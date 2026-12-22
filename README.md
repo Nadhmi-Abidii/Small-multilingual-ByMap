@@ -2,7 +2,7 @@
 
 Test de sélection PFE 2027 — Nadhmi Abidi, TEK-UP.
 
-L’objectif final est de modérer des publications locales en limitant les fraudes manquées et les rejets injustifiés, en particulier en derja. **Étape 1** — un jeu de test annoté et des outils de contrôle. **Étape 2** — des données d’entraînement et de validation indépendantes, et le prétraitement multilingue. **Étape 3** — un modèle TF-IDF + régression logistique entraîné sur ces données. **Étape 4** — la cascade de décision : règles, modèle, revue humaine. **Étape 5** — l’API `POST /moderate/text`. **Étape 6** — la brique visuelle OCR, démontrée sur 10 images. L’évaluation sur le test reste à réaliser.
+L’objectif final est de modérer des publications locales en limitant les fraudes manquées et les rejets injustifiés, en particulier en derja. **Étape 1** — un jeu de test annoté et des outils de contrôle. **Étape 2** — des données d’entraînement et de validation indépendantes, et le prétraitement multilingue. **Étape 3** — un modèle TF-IDF + régression logistique entraîné sur ces données. **Étape 4** — la cascade de décision : règles, modèle, revue humaine. **Étape 5** — l’API `POST /moderate/text`. **Étape 6** — la brique visuelle OCR, démontrée sur 10 images. **Étape 7** — l’évaluation finale sur le jeu de test. **Étape 8** — le Dockerfile et la mesure de latence (extension choisie, section 4).
 
 ## Contenu
 
@@ -28,7 +28,10 @@ bymap-moderation/
 │   ├── data_preparation.md          Rapport de préparation des données
 │   ├── training_report.md           Scores de validation du modèle
 │   ├── threshold_report.md          Comparaison des seuils de revue
-│   └── ocr_demo.md                  Résultats de la démonstration OCR
+│   ├── ocr_demo.md                  Résultats de la démonstration OCR
+│   ├── evaluation.md                Évaluation finale (généré)
+│   ├── error_analysis.md            Analyse des 10 erreurs (rédigée)
+│   └── benchmark.md                 Mesure de latence de l’API (généré)
 ├── scripts/
 │   ├── validate_dataset.py          Contrôles du jeu de test
 │   ├── prepare_data.py              Contrôles du pool, anti-fuite et répartition
@@ -36,7 +39,9 @@ bymap-moderation/
 │   ├── train_model.py               Entraînement TF-IDF + régression logistique
 │   ├── choose_threshold.py          Choix du seuil de revue sur la validation
 │   ├── make_images.py               Création des 10 images
-│   └── demo_ocr.py                  Démonstration OCR + cascade sur les 10 images
+│   ├── demo_ocr.py                  Démonstration OCR + cascade sur les 10 images
+│   ├── evaluate.py                  Évaluation finale sur le jeu de test
+│   └── benchmark.py                 Mesure de latence de POST /moderate/text
 ├── tests/
 │   ├── test_validate_dataset.py     22 tests
 │   ├── test_preprocessing.py        13 tests
@@ -45,7 +50,11 @@ bymap-moderation/
 │   ├── test_train_model.py          5 tests
 │   ├── test_cascade.py              13 tests
 │   ├── test_api.py                  11 tests
-│   └── test_ocr.py                  7 tests
+│   ├── test_ocr.py                  7 tests
+│   ├── test_evaluate.py             8 tests
+│   └── test_benchmark.py            4 tests
+├── Dockerfile                       Image complète : Python, Tesseract, modèle, API
+├── .dockerignore                    Fichiers exclus de l’image
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -62,7 +71,7 @@ if (-not (Test-Path .\.venv\Scripts\python.exe)) { python -m venv .venv }
 python -m pip install -r requirements.txt
 ```
 
-Les étapes 1 et 2 n’utilisent que la bibliothèque standard. Le modèle utilise scikit-learn, joblib, numpy et scipy ; l’API utilise FastAPI, Pydantic et Uvicorn ; les tests de l’API utilisent httpx2. Toutes les versions sont figées dans `requirements.txt`. Aucune clé n’est requise.
+Les étapes 1 et 2 n’utilisent que la bibliothèque standard. Le modèle utilise scikit-learn, joblib, numpy et scipy ; l’API utilise FastAPI, Pydantic et Uvicorn ; les tests de l’API utilisent httpx2. Toutes les versions sont figées dans `requirements.txt`. Aucune clé n’est requise. Pour lancer le projet avec Docker seulement, sans Python ni Tesseract sur la machine, voir l’étape 8.
 
 ## Reproduire les contrôles
 
@@ -76,7 +85,7 @@ Depuis la racine, ces commandes fonctionnent aussi sans activation si PowerShell
 .\.venv\Scripts\python.exe -X utf8 -m unittest discover -s tests -v
 ```
 
-La première commande ouvre le CSV de test en lecture seule et régénère [le rapport](results/dataset_statistics.md). La deuxième contrôle le pool d’entraînement, puis régénère `data/train.csv`, `data/validation.csv` et [son rapport](results/data_preparation.md) à l’identique. La troisième entraîne le modèle (quelques secondes) et écrit [ses scores de validation](results/training_report.md). La quatrième compare les seuils de revue humaine sur la validation ([rapport](results/threshold_report.md)). Lire `$LASTEXITCODE` juste après chaque exécution. La dernière lance 87 tests (ceux de l’OCR demandent Tesseract, voir l’étape 6).
+La première commande ouvre le CSV de test en lecture seule et régénère [le rapport](results/dataset_statistics.md). La deuxième contrôle le pool d’entraînement, puis régénère `data/train.csv`, `data/validation.csv` et [son rapport](results/data_preparation.md) à l’identique. La troisième entraîne le modèle (quelques secondes) et écrit [ses scores de validation](results/training_report.md). La quatrième compare les seuils de revue humaine sur la validation ([rapport](results/threshold_report.md)). Lire `$LASTEXITCODE` juste après chaque exécution. La dernière lance 99 tests (ceux de l’OCR demandent Tesseract, voir l’étape 6).
 
 - **Code 1** en cas d’erreur de structure, de champ manquant, de texte invisible, de doublon, de répartition incorrecte ou d’échec de lecture ou d’écriture. Une lecture interrompue ne produit pas de statistiques partielles. Si l’écriture échoue, vérifier le message dans le terminal avant de consulter un éventuel rapport antérieur.
 - **Code 0** si les contrôles bloquants passent. Les indications de ponctuation seule, d’alphabet incohérent et de ressemblance restent à relire. Le programme ne change ni les textes ni les annotations.
@@ -298,6 +307,115 @@ Sous Windows, Pillow n’a pas le moteur raqm de mise en forme de l’arabe : `s
 | python-bidi 0.6 | ordre d’affichage droite-gauche | LGPL |
 | Police Arial (Windows) | rendu des 10 images | police système, utilisée seulement pour produire les images |
 
+## Étape 7 — Évaluation finale sur le jeu de test
+
+Avant l’évaluation, le modèle, les règles, le prétraitement, le seuil (0,35) et les 240 textes ont été figés ; leurs empreintes SHA-256 sont notées dans [results/evaluation.md](results/evaluation.md). Rien n’a été modifié après la lecture des résultats.
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 scripts\train_model.py   # seulement si models/ est vide
+.\.venv\Scripts\python.exe -X utf8 scripts\evaluate.py      # → results/evaluation.md
+```
+
+**Méthode.** Les 240 textes passent dans `moderate_text()`. Les métriques portent sur l’étiquette renvoyée pour **chaque** texte, y compris la proposition des textes envoyés en revue : une revue n’est jamais comptée comme une bonne réponse. Un faux positif sur `acceptable` est un texte acceptable classé `insult`, `scam` ou `spam`.
+
+| Périmètre | F1 macro | Faux positifs sur acceptable |
+|---|---:|---:|
+| **Global (240)** | **0,690** | 21,7 % (13 / 60) |
+| french (80) | 0,711 | 25,0 % (5 / 20) |
+| arabic (80) | 0,722 | 10,0 % (2 / 20) |
+| arabizi (80) | 0,632 | 30,0 % (6 / 20) |
+
+Matrice de confusion (lignes : vraie classe ; colonnes : classe proposée) :
+
+| | acceptable | insult | scam | spam |
+|---|---:|---:|---:|---:|
+| **acceptable** | 47 | 7 | 3 | 3 |
+| **insult** | 14 | 41 | 1 | 4 |
+| **scam** | 14 | 7 | 34 | 5 |
+| **spam** | 9 | 8 | 0 | 43 |
+
+**Décisions automatiques et revue.** 103 textes sur 240 sont décidés automatiquement (3 par les règles, sans erreur), avec 12 erreurs, dont **2 messages acceptables bloqués** ; 137 partent en revue humaine, dont 63 avec une proposition fausse. Sur les 13 faux positifs `acceptable`, 11 sont donc envoyés en revue et 2 seulement sont bloqués sans humain.
+
+**Lecture.** Le principal défaut est l’inverse de celui que l’on craignait : 37 messages problématiques sur 180 sont proposés `acceptable` (fraudes et insultes manquées), le plus souvent avec une faible confiance. L’Arabizi est l’écriture la plus fragile (F1 0,632, 8 des 12 erreurs automatiques). Comparé à la validation (F1 0,716 pour le modèle seul, 48 % de revue), le test donne un F1 de 0,690 et 57 % de revue : l’écart reste modéré, mais le taux de revue est élevé. Les 10 erreurs analysées et leurs causes probables sont dans [results/error_analysis.md](results/error_analysis.md).
+
+## Étape 8 — Docker et mesure de latence
+
+### Lancer le projet avec Docker uniquement
+
+**Prérequis :** Docker seulement (vérifié avec Docker Desktop 28.5.1 sous Windows 11, moteur WSL2). L’image installe Python 3.12, les dépendances figées de `requirements.txt`, Tesseract 5 avec les langues arabe, française et anglaise, puis **reconstruit le modèle** avec `scripts/train_model.py`, sur les mêmes données et avec les mêmes paramètres. Le [.dockerignore](.dockerignore) exclut `.venv/`, `.git/`, les caches, les fichiers temporaires, les fichiers `.env`, le modèle local `models/` et `tessdata/`.
+
+```powershell
+docker build -t bymap-moderation .                                     # environ 3 min la 1re fois, quelques secondes ensuite
+docker run -d --name bymap-api -p 127.0.0.1:8001:8000 bymap-moderation  # API sur le port 8001 de la machine
+docker ps --filter name=bymap-api                                      # « Up ... 127.0.0.1:8001->8000/tcp »
+docker logs bymap-api                                                  # « Application startup complete. »
+```
+
+`-p 127.0.0.1:8001:8000` relie le port 8001 de la machine au port 8000 du conteneur ; le port 8000 de la machine reste libre pour l’API lancée hors Docker. Swagger : <http://127.0.0.1:8001/docs>. Requête de test :
+
+```powershell
+$body = [System.Text.Encoding]::UTF8.GetBytes('{"text": "N7eb nechri ordinateur"}')
+$r = Invoke-WebRequest -UseBasicParsing -Method Post -Uri http://127.0.0.1:8001/moderate/text -ContentType 'application/json; charset=utf-8' -Body $body
+[System.Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray())
+# {"label":"insult","score":0.32,"stage":"human_review","reason":"Confiance faible (0.32 < 0.35) : ...","needs_review":true}
+```
+
+Tests, évaluation et démonstration OCR dans le conteneur (les rapports sont écrits dans le conteneur, pas sur la machine) :
+
+```powershell
+docker exec bymap-api python -m unittest discover -s tests   # Ran 99 tests ... OK
+docker exec bymap-api python scripts/evaluate.py             # mêmes scores qu'à l'étape 7
+docker exec bymap-api python scripts/demo_ocr.py             # Classification correcte : 9 / 10
+```
+
+Arrêter et nettoyer :
+
+```powershell
+docker stop bymap-api          # arrêter le conteneur
+docker start bymap-api         # le relancer plus tard
+docker rm bymap-api            # supprimer le conteneur (après l'arrêt)
+docker rmi bymap-moderation    # supprimer l'image (facultatif)
+```
+
+### Reproductibilité vérifiée dans Docker (22/12/2026)
+
+| Vérification | Résultat |
+|---|---|
+| Empreintes de `data/test.csv`, `data/train.csv`, `data/validation.csv`, `app/cascade.py`, `app/preprocessing.py` dans l’image | identiques à celles du projet |
+| Rapport d’entraînement (scores de validation 0,675 et 0,716) | identique au bit près |
+| Fichier `models/moderation_model.joblib` | empreinte différente de celle de Windows (`9C91…` contre `502B…`), mais identique d’une construction Docker à l’autre |
+| Décisions sur les 240 textes du test (étiquette, score, étape, revue) | **240 / 240 identiques** au modèle local |
+| Probabilités brutes (960 valeurs) | écart maximal 4,8 × 10⁻¹⁵ : arrondis de calcul entre Windows et Linux |
+| `results/evaluation.md` régénéré | identique, sauf la ligne de l’empreinte du modèle : F1 macro 0,690 / 0,711 / 0,722 / 0,632, même matrice de confusion, mêmes 10 erreurs |
+| Tests dans le conteneur | 99 / 99, aucun ignoré |
+| Démonstration OCR dans le conteneur | 9 / 10, mêmes 10 décisions ; texte lu légèrement différent sur 4 images (Tesseract 5.3.0 et langues Debian dans l’image, 5.4.0 sous Windows) |
+
+Le modèle local n’a pas été remplacé : `.dockerignore` l’exclut et la construction n’écrit rien sur la machine. Une différence binaire du `.joblib` n’est pas un échec : le fichier sérialise des nombres à virgule flottante calculés par des bibliothèques mathématiques différentes ; ce qui compte, ce sont les décisions et les scores, identiques.
+
+### Mesure de latence
+
+```powershell
+# L'API Docker doit tourner sur le port 8001.
+.\.venv\Scripts\python.exe -X utf8 scripts\benchmark.py      # → results/benchmark.md
+# Options : --url http://127.0.0.1:8000/moderate/text (API hors Docker) ; --machine "description"
+```
+
+**Conditions.** Client Python 3.12.5 sur la machine hôte, API dans le conteneur ; Intel Core i5-11300H (4 cœurs, 8 threads), 19,8 Go de RAM, Windows 11, Docker Desktop 28.5.1 (WSL2, 8 CPU et 7,8 Gio alloués). 10 requêtes d’échauffement non mesurées, puis 360 requêtes **séquentielles** : les 120 textes de `data/validation.csv` (40 par écriture) envoyés 3 fois. Chaque durée est mesurée avec `time.perf_counter()`, de l’envoi à la lecture complète de la réponse JSON.
+
+| Minimum | Moyenne | Médiane | P95 | Maximum | Réussies | Échouées |
+|---:|---:|---:|---:|---:|---:|---:|
+| 3,2 ms | 7,2 ms | 5,3 ms | **21,5 ms** | 39,0 ms | 360 | 0 |
+
+Rapport complet, avec le détail par étape : [results/benchmark.md](results/benchmark.md). Sur 4 mesures complètes de 360 requêtes le même jour, la médiane est restée entre 5,1 et 5,4 ms, le P95 entre 20,1 et 23,5 ms, le maximum entre 31,6 et 43,7 ms, sans aucun échec. Les étapes `model` et `human_review` coûtent autant (même calcul du modèle) ; les règles sont un peu plus rapides (3 requêtes seulement). Le **premier appel** après le démarrage du conteneur a pris 1 131 ms (mesuré une fois) : il charge le modèle. L’échauffement l’exclut de la mesure.
+
+**Objectif proposé : P95 ≤ 50 ms par requête**, mesuré côté client, en séquentiel, après échauffement, sur une machine comparable.
+
+- Il part des mesures : le P95 observé (20 à 24 ms) laisse une marge d’environ ×2 pour un serveur moins puissant, des textes plus longs ou d’autres processus.
+- La médiane d’environ 5 ms montre que le calcul (TF-IDF + régression logistique) est léger ; la queue de distribution vient surtout du système (Windows, WSL2, réseau de Docker).
+- Un objectif de 10 ms serait irréaliste (le P95 le dépasse déjà) ; 200 ms serait trop large pour détecter une régression.
+
+**Limites des mesures.** Une seule machine, avec le client et le serveur sur le même ordinateur (pas de vrai réseau). Requêtes séquentielles : le comportement sous charge (plusieurs utilisateurs simultanés) n’est pas mesuré. Textes courts de validation, sans OCR : l’OCR, bien plus lent, n’a pas d’endpoint et n’est pas chronométré. Le premier appel (environ 1,1 s) n’est pas inclus. Avec 360 mesures, le P95 dépend des 18 requêtes les plus lentes, d’où sa variation d’une mesure à l’autre. Sur un serveur Linux sans Docker Desktop, les valeurs seraient différentes.
+
 ## Limites et suite
 
 **Validation humaine partielle.** Seuls les 26 cas ambigus ont été arbitrés par le candidat. Les 214 autres textes, dont les 32 reformulations, restent à relire, notamment pour les écritures mixtes, le naturel de la derja et les éventuelles données personnelles. Le contrôle d’encodage détecte certaines corruptions courantes.
@@ -316,7 +434,7 @@ Après relecture, figer cette version. Ne jamais utiliser ce CSV, ses paraphrase
 
 **Limites des données d’entraînement.** Le pool est synthétique et rédigé par un seul assistant IA : un modèle pourra apprendre son style. Changer de rédacteur entre le test (Codex) et l’entraînement (Claude) réduit ce risque sans l’éliminer. Le contrôle de Jaccard ne détecte que les ressemblances de surface : une paraphrase ou une traduction d’un texte du test lui échapperait. Claude a lu environ 70 textes du test pendant la relecture (les 26 cas ambigus, les 32 reformulations de Codex et les exemples de la documentation) et a évité leurs scénarios ; il n’a pas lu les autres. Les insultes d’entraînement sont en moyenne plus courtes (37,9 caractères) que les fraudes (67,4). Un échantillon aveugle de 60 textes a été préparé pour une relecture (5 scénarios distincts par couple écriture × classe, graine 2612, `scripts/review_sample.py`). Un premier lot de 20 textes en Arabizi a été classé par le candidat avec l’assistance de ChatGPT : accord sur 19 textes sur 20 avec les annotations ; le désaccord (AZ-SP-05a, invitation à un serveur Discord sans indice explicite de diffusion abusive) est signalé comme cas ambigu. Le pool n’est **pas validé par un humain** dans son ensemble.
 
-L’évaluation sur le test, les mesures de latence et Docker restent à réaliser.
+Le rapport de 3 à 5 pages reste à réaliser. Le jeu de test a désormais été lu en entier (par Claude, pour l’analyse des erreurs) : toute amélioration future devra être confirmée sur un nouveau jeu de test.
 
 ## Usage de l’IA
 
@@ -326,7 +444,7 @@ Claude (Anthropic, via Claude Code) a ensuite analysé les 26 cas ambigus et pro
 
 Pour l’étape 2, Claude a rédigé les 600 publications du pool d’entraînement, le module de prétraitement, le script de préparation, le script d’échantillonnage pour la relecture et leurs tests, puis exécuté les contrôles. Lors d’une vérification complémentaire, Claude a signalé un texte d’entraînement trop proche d’un texte de test sur les mots entiers, ainsi qu’un raccourci lexical (FR-SP-10b) ; le candidat a approuvé les deux réécritures et décidé que le contrôle sur les mots resterait un avertissement non bloquant. Le candidat a validé les choix techniques (600 textes, répartition 480/120, graine 42, T-HSAB écarté, contrôles anti-fuite).
 
-Pour l’étape 3, le candidat a imposé le modèle TF-IDF + régression logistique ; Claude a écrit le script d’entraînement et ses tests, et mesuré les deux découpages sur la validation. Pour l’étape 4, le candidat a fixé les types de règles et la méthode de choix du seuil ; Claude a écrit la cascade, le script de comparaison des seuils et leurs tests. Pour l’étape 5, Claude a écrit l’API FastAPI et ses tests, et l’a lancée localement. Pour l’étape 6, Claude a écrit le module OCR, le script de création des 10 images (textes rédigés par Claude), la démonstration et leurs tests.
+Pour l’étape 3, le candidat a imposé le modèle TF-IDF + régression logistique ; Claude a écrit le script d’entraînement et ses tests, et mesuré les deux découpages sur la validation. Pour l’étape 4, le candidat a fixé les types de règles et la méthode de choix du seuil ; Claude a écrit la cascade, le script de comparaison des seuils et leurs tests. Pour l’étape 5, Claude a écrit l’API FastAPI et ses tests, et l’a lancée localement. Pour l’étape 6, Claude a écrit le module OCR, le script de création des 10 images (textes rédigés par Claude), la démonstration et leurs tests. Pour l’étape 7, Claude a écrit le script d’évaluation et ses tests, et rédigé l’analyse des 10 erreurs ; ses causes sont des hypothèses appuyées sur des mesures. Pour l’étape 8, le candidat a choisi l’extension (latence et Dockerfile) et autorisé la reconstruction du modèle dans Docker ; Claude a écrit le Dockerfile, le `.dockerignore`, le script de mesure et ses tests, construit l’image, exécuté les vérifications et les mesures, et proposé l’objectif de latence à partir des valeurs obtenues.
 
 Ces interventions de l’IA ne constituent pas une validation humaine des 214 textes de test non arbitrés ni des 600 textes d’entraînement. Aucun corpus externe n’a été utilisé. Les exemples présentent des situations fictives, sans coordonnées personnelles ni lien actif.
 

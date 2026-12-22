@@ -1,4 +1,3 @@
-import shutil
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -10,11 +9,24 @@ from PIL import Image
 from app import cascade, ocr
 
 IMAGES = Path(__file__).resolve().parents[1] / "data" / "images"
-TESSERACT_READY = (
-    (shutil.which("tesseract") is not None or ocr.WINDOWS_TESSERACT.exists())
-    and (ocr.LOCAL_TESSDATA / "ara.traineddata").exists()
-)
 MODEL_READY = cascade.MODEL_PATH.exists()
+
+
+def tesseract_ready():
+    """Vrai si Tesseract est installé et connaît l'arabe.
+
+    Fonctionne sous Windows (dossier tessdata/ du projet) comme dans Docker
+    (langues installées par apt) : on interroge directement Tesseract.
+    """
+    ocr.configure_tesseract()
+    try:
+        languages = pytesseract.get_languages()
+    except pytesseract.TesseractNotFoundError:
+        return False
+    return "ara" in languages
+
+
+TESSERACT_READY = tesseract_ready()
 
 
 class InputErrorTests(unittest.TestCase):

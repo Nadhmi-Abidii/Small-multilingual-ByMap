@@ -1,0 +1,29 @@
+# Fichiers à ne pas envoyer à « docker build ».
+
+# Environnement Python local et caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Historique Git et réglages d'éditeur
+.git/
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.bak
+Thumbs.db
+.DS_Store
+
+# Secrets : jamais dans une image
+.env
+.env.*
+
+# Modèle local : l'image le reconstruit avec scripts/train_model.py
+models/
+
+# Langues Tesseract téléchargées pour Windows : l'image installe les siennes
+tessdata/
