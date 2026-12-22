@@ -9,6 +9,7 @@
 Fonction principale : moderate_text(text).
 """
 
+import re
 from pathlib import Path
 
 import joblib
@@ -77,6 +78,18 @@ def find_keyword(normalized_text, keywords):
     return None
 
 
+def find_warning(normalized_text):
+    """Renvoyer le premier mot de mise en garde trouvé au DÉBUT d'un mot, ou None.
+
+    « \\b » est une frontière de mot : « ne payez » est trouvé dans
+    « ne payez rien » mais pas dans « smartphone payez » (fin de « smartphone »).
+    """
+    for keyword in WARNING_WORDS:
+        if re.search(r"\b" + re.escape(keyword), normalized_text):
+            return keyword
+    return None
+
+
 def find_links(raw_text):
     """Liens du texte BRUT : le texte normalisé les a remplacés par <url>."""
     return URL.findall(raw_text)
@@ -101,7 +114,7 @@ def apply_rules(raw_text, normalized_text):
     """
     # Une mise en garde contient souvent les mêmes mots qu'une arnaque :
     # on laisse alors le modèle décider.
-    if find_keyword(normalized_text, WARNING_WORDS):
+    if find_warning(normalized_text):
         return None
 
     has_phone = "<phone>" in normalized_text

@@ -25,3 +25,5 @@ docs/*
 models/
 
 result/
+# Langues Tesseract (ara, fra, eng) : téléchargées par la commande du README
+tessdata/

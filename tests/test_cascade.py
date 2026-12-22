@@ -57,6 +57,13 @@ class RuleTests(unittest.TestCase):
             "Attention arnaque : on vous dit que vous avez gagné, ne payez pas les frais."))
         self.assertIsNone(rules_only("رد بالك، اللي يقلك ربحت جائزة وخلص المعلوم راهو تحيل."))
 
+    def test_end_of_a_word_is_not_a_warning(self):
+        # Bug trouvé par la démonstration OCR : « smartphone payez » contient
+        # « ne payez » ; ce n'est pas une mise en garde.
+        result = rules_only("Vous avez gagné un smartphone. Payez 19 DT de frais.")
+        self.assertIsNotNone(result)
+        self.assertEqual(result["label"], "scam")
+
     def test_empty_text_is_refused(self):
         for text in ("", "   ", "\u200b"):
             with self.subTest(text=repr(text)):

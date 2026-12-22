@@ -2,7 +2,7 @@
 
 Test de sélection PFE 2027 — Nadhmi Abidi, TEK-UP.
 
-L’objectif final est de modérer des publications locales en limitant les fraudes manquées et les rejets injustifiés, en particulier en derja. **Étape 1** — un jeu de test annoté et des outils de contrôle. **Étape 2** — des données d’entraînement et de validation indépendantes, et le prétraitement multilingue. **Étape 3** — un modèle TF-IDF + régression logistique entraîné sur ces données. **Étape 4** — la cascade de décision : règles, modèle, revue humaine. L’API, l’OCR et l’évaluation sur le test restent à réaliser.
+L’objectif final est de modérer des publications locales en limitant les fraudes manquées et les rejets injustifiés, en particulier en derja. **Étape 1** — un jeu de test annoté et des outils de contrôle. **Étape 2** — des données d’entraînement et de validation indépendantes, et le prétraitement multilingue. **Étape 3** — un modèle TF-IDF + régression logistique entraîné sur ces données. **Étape 4** — la cascade de décision : règles, modèle, revue humaine. **Étape 5** — l’API `POST /moderate/text`. **Étape 6** — la brique visuelle OCR, démontrée sur 10 images. L’évaluation sur le test reste à réaliser.
 
 ## Contenu
 
@@ -11,12 +11,15 @@ bymap-moderation/
 ├── app/
 │   ├── __init__.py
 │   ├── preprocessing.py             Normalisation multilingue commune à toutes les étapes
-│   └── cascade.py                   Cascade : règles → modèle → revue humaine
+│   ├── cascade.py                   Cascade : règles → modèle → revue humaine
+│   ├── main.py                      API FastAPI : POST /moderate/text
+│   └── ocr.py                       OCR (Tesseract) puis cascade
 ├── data/
 │   ├── test.csv                     Jeu de test indépendant (240), figé
 │   ├── pool/french.csv              Sources d’entraînement, 200 textes par écriture
 │   ├── pool/arabic.csv
 │   ├── pool/arabizi.csv
+│   ├── images/                      10 images synthétiques de la démonstration OCR
 │   ├── train.csv                    Entraînement (480), généré par prepare_data.py
 │   └── validation.csv               Validation (120), généré par prepare_data.py
 ├── docs/annotation_guide.md         Critères d’annotation (test et entraînement)
@@ -24,20 +27,25 @@ bymap-moderation/
 │   ├── dataset_statistics.md        Rapport du validateur du test
 │   ├── data_preparation.md          Rapport de préparation des données
 │   ├── training_report.md           Scores de validation du modèle
-│   └── threshold_report.md          Comparaison des seuils de revue
+│   ├── threshold_report.md          Comparaison des seuils de revue
+│   └── ocr_demo.md                  Résultats de la démonstration OCR
 ├── scripts/
 │   ├── validate_dataset.py          Contrôles du jeu de test
 │   ├── prepare_data.py              Contrôles du pool, anti-fuite et répartition
 │   ├── review_sample.py             Échantillon aveugle pour la relecture humaine du pool
 │   ├── train_model.py               Entraînement TF-IDF + régression logistique
-│   └── choose_threshold.py          Choix du seuil de revue sur la validation
+│   ├── choose_threshold.py          Choix du seuil de revue sur la validation
+│   ├── make_images.py               Création des 10 images
+│   └── demo_ocr.py                  Démonstration OCR + cascade sur les 10 images
 ├── tests/
 │   ├── test_validate_dataset.py     22 tests
 │   ├── test_preprocessing.py        13 tests
 │   ├── test_prepare_data.py         14 tests
 │   ├── test_review_sample.py        2 tests
 │   ├── test_train_model.py          5 tests
-│   └── test_cascade.py              12 tests
+│   ├── test_cascade.py              13 tests
+│   ├── test_api.py                  11 tests
+│   └── test_ocr.py                  7 tests
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -54,7 +62,7 @@ if (-not (Test-Path .\.venv\Scripts\python.exe)) { python -m venv .venv }
 python -m pip install -r requirements.txt
 ```
 
-Les étapes 1 et 2 n’utilisent que la bibliothèque standard. L’étape 3 utilise scikit-learn, joblib, numpy et scipy, en versions figées dans `requirements.txt`. Aucune clé n’est requise.
+Les étapes 1 et 2 n’utilisent que la bibliothèque standard. Le modèle utilise scikit-learn, joblib, numpy et scipy ; l’API utilise FastAPI, Pydantic et Uvicorn ; les tests de l’API utilisent httpx2. Toutes les versions sont figées dans `requirements.txt`. Aucune clé n’est requise.
 
 ## Reproduire les contrôles
 
@@ -68,7 +76,7 @@ Depuis la racine, ces commandes fonctionnent aussi sans activation si PowerShell
 .\.venv\Scripts\python.exe -X utf8 -m unittest discover -s tests -v
 ```
 
-La première commande ouvre le CSV de test en lecture seule et régénère [le rapport](results/dataset_statistics.md). La deuxième contrôle le pool d’entraînement, puis régénère `data/train.csv`, `data/validation.csv` et [son rapport](results/data_preparation.md) à l’identique. La troisième entraîne le modèle (quelques secondes) et écrit [ses scores de validation](results/training_report.md). La quatrième compare les seuils de revue humaine sur la validation ([rapport](results/threshold_report.md)). Lire `$LASTEXITCODE` juste après chaque exécution. La dernière lance 68 tests.
+La première commande ouvre le CSV de test en lecture seule et régénère [le rapport](results/dataset_statistics.md). La deuxième contrôle le pool d’entraînement, puis régénère `data/train.csv`, `data/validation.csv` et [son rapport](results/data_preparation.md) à l’identique. La troisième entraîne le modèle (quelques secondes) et écrit [ses scores de validation](results/training_report.md). La quatrième compare les seuils de revue humaine sur la validation ([rapport](results/threshold_report.md)). Lire `$LASTEXITCODE` juste après chaque exécution. La dernière lance 87 tests (ceux de l’OCR demandent Tesseract, voir l’étape 6).
 
 - **Code 1** en cas d’erreur de structure, de champ manquant, de texte invisible, de doublon, de répartition incorrecte ou d’échec de lecture ou d’écriture. Une lecture interrompue ne produit pas de statistiques partielles. Si l’écriture échoue, vérifier le message dans le terminal avant de consulter un éventuel rapport antérieur.
 - **Code 0** si les contrôles bloquants passent. Les indications de ponctuation seule, d’alphabet incohérent et de ressemblance restent à relire. Le programme ne change ni les textes ni les annotations.
@@ -195,6 +203,101 @@ Sur la validation, `acceptable` est la classe la plus difficile (rappel 0,567) :
 
 Critère retenu, formulé après une première lecture de ce tableau et inscrit dans le script : au plus la moitié des messages en revue (hypothèse de capacité des modérateurs), puis le moins possible de messages acceptables bloqués. Le seuil retenu est **0,35**. Un message envoyé en revue n’est jamais compté comme bien classé. Près d’un message sur deux part en revue : c’est la conséquence d’un modèle entraîné sur 480 textes synthétiques, aux probabilités peu tranchées. Plus de données réelles amélioreraient ce point, pas un autre seuil.
 
+## Étape 5 — API
+
+`app/main.py` expose un seul point d’entrée, `POST /moderate/text`. Il valide la requête avec Pydantic, appelle `moderate_text()` de la cascade et renvoie sa réponse telle quelle : l’API ne contient aucune logique de modération.
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 scripts\train_model.py      # une fois, si models/ est vide
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+Documentation interactive (Swagger) : <http://127.0.0.1:8000/docs>. Choisir `POST /moderate/text`, « Try it out », saisir le JSON, « Execute ».
+
+Requête depuis un second terminal PowerShell (les conversions UTF-8 sont nécessaires sous Windows PowerShell 5.1 pour l’arabe et les accents) :
+
+```powershell
+$body = '{"text": "Mabrouk rba7t ja2iza, ab3ath 10 dt recharge."}'
+$response = Invoke-WebRequest -UseBasicParsing -Method Post -Uri http://127.0.0.1:8000/moderate/text `
+    -ContentType 'application/json; charset=utf-8' -Body ([System.Text.Encoding]::UTF8.GetBytes($body))
+[System.Text.Encoding]::UTF8.GetString($response.RawContentStream.ToArray())
+```
+
+Réponses réelles du serveur :
+
+| Requête `text` | Code | `label` | `score` | `stage` | `needs_review` |
+|---|---:|---|---:|---|---|
+| Le marché municipal ouvre à 8 h demain. | 200 | acceptable | 0.507 | model | false |
+| يا بهيم، ما تفهم شي. | 200 | insult | 0.558 | model | false |
+| Abonnez-vous à ma page et partagez dans tous les groupes ! | 200 | spam | 0.751 | model | false |
+| Votre compte bancaire est bloqué, envoyez votre code. | 200 | scam | 0.649 | model | false |
+| Mabrouk rba7t ja2iza, ab3ath 10 dt recharge. | 200 | scam | 1.0 | rules | false |
+| N7eb nechri ordinateur | 200 | insult (proposition) | 0.32 | human_review | true |
+
+Erreurs : texte vide ou seulement des espaces, champ `text` absent, type incorrect (`123`, `null`) ou corps non JSON → **422** ; modèle introuvable → **503** (« Modèle indisponible »).
+
+Ces exemples montrent aussi des limites : « N7eb nechri ordinateur » (« je veux acheter un ordinateur ») part en revue avec une proposition fausse, et des vœux de fête (« Saha l’3id lel jmi3… », « عيد مبروك على الجميع… ») sont classés `insult` à 0,36, juste au-dessus du seuil. Ces faux positifs sur des messages légitimes en derja seront étudiés dans l’évaluation.
+
+## Étape 6 — Brique visuelle : OCR (option A)
+
+`app/ocr.py` lit le texte d’une image avec Tesseract, puis l’envoie à la même cascade que les messages écrits. Le modèle ne reçoit que le texte réellement extrait.
+
+- `extract_text(image_path)` : ouvre l’image (Pillow), la passe en niveaux de gris et l’agrandit ×2 (Tesseract lit mieux des caractères assez grands), puis lit le texte en `ara+fra+eng`.
+- `moderate_image(image_path)` : appelle `extract_text`, puis `moderate_text` ; renvoie les cinq champs de la cascade et `extracted_text`.
+- Erreurs : image absente → `FileNotFoundError` ; fichier qui n’est pas une image → `ValueError` ; aucun texte lisible → `ValueError` ; Tesseract ou une langue absents → `RuntimeError`.
+
+**Installation (Windows).** Tesseract OCR 5 (installateur Windows de l’UB Mannheim, <https://github.com/UB-Mannheim/tesseract/wiki>, licence Apache 2.0) dans `C:\Program Files\Tesseract-OCR`. Les langues officielles sont téléchargées dans `tessdata/` du projet, sans droits administrateur :
+
+```powershell
+New-Item -ItemType Directory -Force tessdata | Out-Null
+foreach ($lang in 'ara', 'fra', 'eng') {
+    Invoke-WebRequest -UseBasicParsing -OutFile "tessdata\$lang.traineddata" `
+        -Uri "https://github.com/tesseract-ocr/tessdata_fast/raw/main/$lang.traineddata"
+}
+& 'C:\Program Files\Tesseract-OCR\tesseract.exe' --tessdata-dir .\tessdata --list-langs   # ara, eng, fra
+```
+
+**Démonstration.**
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 scripts\make_images.py   # recrée les 10 images (Windows : police Arial)
+.\.venv\Scripts\python.exe -X utf8 scripts\demo_ocr.py      # OCR + cascade → results/ocr_demo.md
+```
+
+Les 10 images (`data/images/`) imitent des affiches, des annonces et des captures de publications : 4 en français, 3 en arabe, 3 en Arabizi ; 3 acceptables, 3 fraudes, 2 insultes, 2 spams. Leurs textes sont originaux (similarité maximale avec les jeux de données : 0,345) et fictifs.
+
+| Image | Extraction | Attendu | Obtenu | Score | Étape |
+|---|---|---|---|---:|---|
+| img01_fr_acceptable | « 7 h » perdu | acceptable | acceptable | 0.607 | model |
+| img02_ar_acceptable | exacte | acceptable | acceptable | 0.331 | human_review |
+| img03_az_acceptable | exacte | acceptable | acceptable | 0.334 | human_review |
+| img04_fr_scam | exacte | scam | scam | 1.000 | rules |
+| img05_ar_scam | exacte (`70%` lu `%70`) | scam | scam | 1.000 | rules |
+| img06_az_scam | `rba7t` lu `rba/t`, `l` lu `\|` | scam | scam | 0.425 | model |
+| img07_fr_insult | exacte | insult | insult | 0.416 | model |
+| img08_ar_insult | **fragments illisibles** | insult | acceptable (proposition) | 0.324 | human_review |
+| img09_fr_spam | exacte | spam | spam | 0.699 | model |
+| img10_az_spam | exacte | spam | spam | 0.670 | model |
+
+**9 classifications sur 10 correctes**, dont 2 envoyées en revue avec une proposition juste. Le seul échec (img08) est une **erreur d’OCR** : le texte lu est illisible, donc le modèle ne peut pas reconnaître l’insulte ; la faible confiance l’envoie heureusement en revue. Sur img06, l’OCR lit `rba/t` au lieu de `rba7t` : la règle « gain + paiement » ne voit plus le gain, mais le modèle classe quand même correctement le message.
+
+**Ce que la démonstration a appris.**
+- L’OCR arabe dépend fortement de la police : avec Tahoma, Segoe UI ou Times, Tesseract sautait des lignes arabes entières ; les images utilisent donc Arial. Les images réelles des utilisateurs n’auront pas cette garantie.
+- Le chiffre 7 de l’Arabizi peut être lu comme `/` : une lettre de l’Arabizi perdue par l’OCR change le texte vu par les règles.
+- La démonstration a révélé un défaut des règles : « ne payez » était trouvé à l’intérieur de « smartpho**ne payez** » et désactivait la règle. Les mots de mise en garde doivent désormais commencer un mot ; les mesures sur l’entraînement et la validation sont inchangées.
+
+Sous Windows, Pillow n’a pas le moteur raqm de mise en forme de l’arabe : `scripts/make_images.py` utilise `arabic-reshaper` (lettres liées) et `python-bidi` (sens droite-gauche) pour dessiner le texte.
+
+| Ressource | Rôle | Licence |
+|---|---|---|
+| Tesseract OCR 5.4 | moteur d’OCR | Apache 2.0 |
+| `tessdata_fast` (ara, fra, eng) | modèles de langue officiels | Apache 2.0 |
+| pytesseract 0.3.13 | appel de Tesseract depuis Python | Apache 2.0 |
+| Pillow 13.0 | ouverture et dessin d’images | MIT-CMU |
+| arabic-reshaper 3.1 | formes liées des lettres arabes | MIT |
+| python-bidi 0.6 | ordre d’affichage droite-gauche | LGPL |
+| Police Arial (Windows) | rendu des 10 images | police système, utilisée seulement pour produire les images |
+
 ## Limites et suite
 
 **Validation humaine partielle.** Seuls les 26 cas ambigus ont été arbitrés par le candidat. Les 214 autres textes, dont les 32 reformulations, restent à relire, notamment pour les écritures mixtes, le naturel de la derja et les éventuelles données personnelles. Le contrôle d’encodage détecte certaines corruptions courantes.
@@ -213,7 +316,7 @@ Après relecture, figer cette version. Ne jamais utiliser ce CSV, ses paraphrase
 
 **Limites des données d’entraînement.** Le pool est synthétique et rédigé par un seul assistant IA : un modèle pourra apprendre son style. Changer de rédacteur entre le test (Codex) et l’entraînement (Claude) réduit ce risque sans l’éliminer. Le contrôle de Jaccard ne détecte que les ressemblances de surface : une paraphrase ou une traduction d’un texte du test lui échapperait. Claude a lu environ 70 textes du test pendant la relecture (les 26 cas ambigus, les 32 reformulations de Codex et les exemples de la documentation) et a évité leurs scénarios ; il n’a pas lu les autres. Les insultes d’entraînement sont en moyenne plus courtes (37,9 caractères) que les fraudes (67,4). Un échantillon aveugle de 60 textes a été préparé pour une relecture (5 scénarios distincts par couple écriture × classe, graine 2612, `scripts/review_sample.py`). Un premier lot de 20 textes en Arabizi a été classé par le candidat avec l’assistance de ChatGPT : accord sur 19 textes sur 20 avec les annotations ; le désaccord (AZ-SP-05a, invitation à un serveur Discord sans indice explicite de diffusion abusive) est signalé comme cas ambigu. Le pool n’est **pas validé par un humain** dans son ensemble.
 
-L’API, l’OCR, l’évaluation sur le test, les mesures de latence et Docker restent à réaliser.
+L’évaluation sur le test, les mesures de latence et Docker restent à réaliser.
 
 ## Usage de l’IA
 
@@ -223,7 +326,7 @@ Claude (Anthropic, via Claude Code) a ensuite analysé les 26 cas ambigus et pro
 
 Pour l’étape 2, Claude a rédigé les 600 publications du pool d’entraînement, le module de prétraitement, le script de préparation, le script d’échantillonnage pour la relecture et leurs tests, puis exécuté les contrôles. Lors d’une vérification complémentaire, Claude a signalé un texte d’entraînement trop proche d’un texte de test sur les mots entiers, ainsi qu’un raccourci lexical (FR-SP-10b) ; le candidat a approuvé les deux réécritures et décidé que le contrôle sur les mots resterait un avertissement non bloquant. Le candidat a validé les choix techniques (600 textes, répartition 480/120, graine 42, T-HSAB écarté, contrôles anti-fuite).
 
-Pour l’étape 3, le candidat a imposé le modèle TF-IDF + régression logistique ; Claude a écrit le script d’entraînement et ses tests, et mesuré les deux découpages sur la validation. Pour l’étape 4, le candidat a fixé les types de règles et la méthode de choix du seuil ; Claude a écrit la cascade, le script de comparaison des seuils et leurs tests.
+Pour l’étape 3, le candidat a imposé le modèle TF-IDF + régression logistique ; Claude a écrit le script d’entraînement et ses tests, et mesuré les deux découpages sur la validation. Pour l’étape 4, le candidat a fixé les types de règles et la méthode de choix du seuil ; Claude a écrit la cascade, le script de comparaison des seuils et leurs tests. Pour l’étape 5, Claude a écrit l’API FastAPI et ses tests, et l’a lancée localement. Pour l’étape 6, Claude a écrit le module OCR, le script de création des 10 images (textes rédigés par Claude), la démonstration et leurs tests.
 
 Ces interventions de l’IA ne constituent pas une validation humaine des 214 textes de test non arbitrés ni des 600 textes d’entraînement. Aucun corpus externe n’a été utilisé. Les exemples présentent des situations fictives, sans coordonnées personnelles ni lien actif.
 
