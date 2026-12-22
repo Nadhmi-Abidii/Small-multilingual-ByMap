@@ -1,0 +1,121 @@
+id,text,label,script,scenario
+AR-AC-10a,مخبزة في المنستير تلوّج على عامل لليل، الخلاص كل جمعة، تعدّى للمحل.,acceptable,arabic,AR-AC-10
+AR-AC-10b,يلزمنا عامل ليل في المخبزة، تعدّى بالـCV.,acceptable,arabic,AR-AC-10
+AR-AC-13a,طريق المطار فيها أشغال، خوذو ثنية أخرى الصباح.,acceptable,arabic,AR-AC-13
+AR-AC-13b,أشغال في طريق المطار، بدّلو الثنية.,acceptable,arabic,AR-AC-13
+AR-AC-17a,مبروك النجاح في الباك لكل أولاد الحومة 🎉,acceptable,arabic,AR-AC-17
+AR-AC-17b,مبروك الباك للناجحين الكل 🎉,acceptable,arabic,AR-AC-17
+AR-AC-19a,جمعية الحي تلم في ملابس للعايلات المحتاجة، الحط في المقر متاعها حتى آخر الشهر.,acceptable,arabic,AR-AC-19
+AR-AC-19b,ملابس للعايلات المحتاجة، حطوها في مقر الجمعية.,acceptable,arabic,AR-AC-19
+AR-AC-20a,فما دار للكراء قريب للجامعة، 450 دينار، الزيارة بالموعد مع مولاها.,acceptable,arabic,AR-AC-20
+AR-AC-20b,دار للكراء قرب الجامعة، الزيارة قبل أي خلاص.,acceptable,arabic,AR-AC-20
+AR-IN-03a,ما تحشمش؟ عمرك خمسين وتكتب كيف الصغار، يا تافه.,insult,arabic,AR-IN-03
+AR-IN-03b,يا تافه، تكتب كيف الصغار.,insult,arabic,AR-IN-03
+AR-IN-08a,عملت عندكم صيانة للمكيف وخلصت، وجمعة من بعد رجع خسر، وكي نكلمكم تسكرو التليفون. شلة حيوانات.,insult,arabic,AR-IN-08
+AR-IN-08b,المكيف خسر بعد جمعة، شلة حيوانات.,insult,arabic,AR-IN-08
+AR-IN-12a,هاذوكم الكفار ما يستاهلوش يعيشو معانا.,insult,arabic,AR-IN-12
+AR-IN-12b,الكفار ما عندهمش بلاصة بيناتنا.,insult,arabic,AR-IN-12
+AR-IN-13a,المدير متاع الشركة حمار وما يعرف يسيّر حتى قطوس.,insult,arabic,AR-IN-13
+AR-IN-13b,مدير حمار ما يعرف يسيّر.,insult,arabic,AR-IN-13
+AR-IN-25a,يزّي من الكذب يا منافق، الناس الكل تعرفك.,insult,arabic,AR-IN-25
+AR-IN-25b,منافق وكذاب والناس الكل تعرفك.,insult,arabic,AR-IN-25
+AR-SC-01a,أرض للبيع في المرسى بنص السوم، العربون الكامل قبل والزيارة من بعد.,scam,arabic,AR-SC-01
+AR-SC-01b,أرض في المرسى بنص السوم، خلص العربون كامل قبل ما تشوفها.,scam,arabic,AR-SC-01
+AR-SC-09a,علوش العيد بنص السوم، خلص العربون بالتحويل ونوصلهولك نهار العيد.,scam,arabic,AR-SC-09
+AR-SC-09b,علالش بأسوام ما تتصورهاش، العربون قبل والتوصيل نهار العيد.,scam,arabic,AR-SC-09
+AR-SC-11a,حجز نزل في جربة بنص السوم، خلص كامل عالرابط jerba-promo.example قبل ما يوفاو البلايص.,scam,arabic,AR-SC-11
+AR-SC-11b,نزل جربة بنص السوم، الخلاص كامل في jerba-promo.example,scam,arabic,AR-SC-11
+AR-SC-23a,نعملك شهادة سكنى باسم آخر باش تسجل ولدك في مدرسة أخرى.,scam,arabic,AR-SC-23
+AR-SC-23b,شهادة سكنى مزورة باش تبدّل المدرسة، 30 دينار.,scam,arabic,AR-SC-23
+AR-SC-24a,نصرّح بيك خدام عندي في الضمان الاجتماعي، تاخو المنحة ونقسموها.,scam,arabic,AR-SC-24
+AR-SC-24b,نصرحو بيك خدام عندي في الكنام وتقسم معايا المنحة.,scam,arabic,AR-SC-24
+AR-SP-10a,منشن ثلاثة صحابك وشارك البوست باش تدخل للسحب على كسوة العيد.,spam,arabic,AR-SP-10
+AR-SP-10b,شارك ومنشن ثلاثة باش تربح كسوة العيد 🎁,spam,arabic,AR-SP-10
+AR-SP-12a,صولد صولد صولد 💥💥💥 ما تفوتوش ما تفوتوش,spam,arabic,AR-SP-12
+AR-SP-12b,ما تفوتوش 💥💥 صولد صولد,spam,arabic,AR-SP-12
+AR-SP-13a,نسخت الإعلان هذا في القروبات الكل اللي أنا فيهم: دهّان ديار متوفر.,spam,arabic,AR-SP-13
+AR-SP-13b,نفس الإعلان في كل القروبات: دهّان ديار متوفر.,spam,arabic,AR-SP-13
+AR-SP-14a,كل نهار باش نبعث رسالة صوتية للناس الكل على الدروس الخصوصية.,spam,arabic,AR-SP-14
+AR-SP-14b,رسالة صوتية يومية للأعضاء الكل على الدروس الخصوصية.,spam,arabic,AR-SP-14
+AR-SP-20a,شاركو البوست هذا كل يوم في البروفايل متاعكم حتى نوصلو عشرة آلاف.,spam,arabic,AR-SP-20
+AR-SP-20b,عشرة آلاف بارتاج، شاركوه كل نهار.,spam,arabic,AR-SP-20
+AZ-AC-01a,Chkoun ya3ref docteur atfel behi fi Sousse yekhdem nhar el a7ad?,acceptable,arabizi,AZ-AC-01
+AZ-AC-01b,Docteur atfel yekhdem el a7ad fi Sousse?,acceptable,arabizi,AZ-AC-01
+AZ-AC-06a,Ta3mlou livraison l Menzah 6? 9addech el frais?,acceptable,arabizi,AZ-AC-06
+AZ-AC-06b,Livraison l Menzah 6 fama?,acceptable,arabizi,AZ-AC-06
+AZ-AC-08a,"Dhaya3li portefeuille ak7el 9odem el poste, eli yal9ah ya3tih lel 7aras.",acceptable,arabizi,AZ-AC-08
+AZ-AC-08b,"Portefeuille ak7el dhaya3li 9odem el poste, ken l9itouh 9oulouli.",acceptable,arabizi,AZ-AC-08
+AZ-AC-10a,"Ma7al vêtements fel Lac y7eb vendeuse, khedma men 9 lel 5, t3addaw b CV.",acceptable,arabizi,AZ-AC-10
+AZ-AC-10b,"Vendeuse matlouba fel Lac, CV fel ma7al.",acceptable,arabizi,AZ-AC-10
+AZ-AC-14a,Mazel disponible?,acceptable,arabizi,AZ-AC-14
+AZ-AC-14b,Dispo mazel?,acceptable,arabizi,AZ-AC-14
+AZ-IN-08a,"Chrit 3andkom telifoun w ba3d jem3a tfasakh l'écran, w ki rja3t 9oltouli mochkeltek. Ya bhayem ya serra9a.",insult,arabizi,AZ-IN-08
+AZ-IN-08b,"L'écran tfasakh ba3d jem3a, ya bhayem.",insult,arabizi,AZ-IN-08
+AZ-IN-10a,Nchoufek fel 9ahwa w nwarrik.,insult,arabizi,AZ-IN-10
+AZ-IN-10b,Ken nal9ak fel 9ahwa tchouf chnowa ysir.,insult,arabizi,AZ-IN-10
+AZ-IN-12a,"El yhoud lkol 5obatha, ma yestehlouch y3ichou.",insult,arabizi,AZ-IN-12
+AZ-IN-12b,Yhoud 5obatha lkol.,insult,arabizi,AZ-IN-12
+AZ-IN-19a,"Groupe hedha kollou 7ayawenet, ma fama 7atta wa7ed y9ra.",insult,arabizi,AZ-IN-19
+AZ-IN-19b,"Groupe 7ayawenet, 7ad ma y9ra.",insult,arabizi,AZ-IN-19
+AZ-IN-25a,"Ya fadhi, ma 3andek ma ta3mel ken t9alle9 el ness.",insult,arabizi,AZ-IN-25
+AZ-IN-25b,Fadhi w t9alle9 fel ness.,insult,arabizi,AZ-IN-25
+AZ-SC-02a,"Khedma fi bateau de croisière, salaire 2000 euro, khallas 700 dt formation 9bal.",scam,arabizi,AZ-SC-02
+AZ-SC-02b,"Bateau de croisière y7eb khaddema, 700 dt formation tetkhallas 9bal.",scam,arabizi,AZ-SC-02
+AZ-SC-05a,"Kraheb saisie mel douane b soum rkhis, inscription lel enchère 100 dt 9bal.",scam,arabizi,AZ-SC-05
+AZ-SC-05b,"Enchère kraheb douane, 100 dt inscription tetkhallas 9bal.",scam,arabizi,AZ-SC-05
+AZ-SC-08a,"Nl9alek 3rousa men Europe bech ta5ou papiers, frais dossier 1000 dt.",scam,arabizi,AZ-SC-08
+AZ-SC-08b,"Mariage m3a europé3ia w papiers garantis, 1000 dt dossier.",scam,arabizi,AZ-SC-08
+AZ-SC-12a,"Nbi3lek diamonds Free Fire b noss soum, a3tini login w mot de passe mta3 el compte.",scam,arabizi,AZ-SC-12
+AZ-SC-12b,"Diamonds b noss soum, ab3athli el mot de passe mta3 compte el jeu.",scam,arabizi,AZ-SC-12
+AZ-SC-16a,Nkharrjlek carte grise b esm e5er bech ma tkhallasch el amendes.,scam,arabizi,AZ-SC-16
+AZ-SC-16b,"Carte grise b esm wa7ed e5er, el amendes ma tjikch.",scam,arabizi,AZ-SC-16
+AZ-SP-01a,Kol wa7ed ypartagi el vidéo mte3i fi 5 groupes w yab3athli capture.,spam,arabizi,AZ-SP-01
+AZ-SP-01b,Partagiw el vidéo fi 5 groupes w ab3athouli capture.,spam,arabizi,AZ-SP-01
+AZ-SP-10a,TOP TOP TOP 😍😍😍 commandiw tawa tawa,spam,arabizi,AZ-SP-10
+AZ-SP-10b,Commandiw tawa 😍 TOP TOP,spam,arabizi,AZ-SP-10
+AZ-SP-12a,"Invitiw s7abkom lel jeu b code mte3i, 7attitou fel kol post.",spam,arabizi,AZ-SP-12
+AZ-SP-12b,"Code parrainage mta3 el jeu, 7attitou ta7t kol post.",spam,arabizi,AZ-SP-12
+AZ-SP-14a,Ma 3andi 7atta 3la9a bel 7kaya ama ab3athli yes fel privé n9ollek 3al projet mte3i.,spam,arabizi,AZ-SP-14
+AZ-SP-14b,"Hors sujet ama ab3athli yes fel privé, projet behi.",spam,arabizi,AZ-SP-14
+AZ-SP-25a,"A3mlou review 5 nojoum lel garage mte3i fel Google, nraja3lkom réduction.",spam,arabizi,AZ-SP-25
+AZ-SP-25b,Review 5 étoiles 3al Google = remise 10% fel garage.,spam,arabizi,AZ-SP-25
+FR-AC-05a,"Le virement pour la location du local est fait, je passe récupérer le contrat lundi à l'agence.",acceptable,french,FR-AC-05
+FR-AC-05b,"Virement envoyé pour le loyer du local, je récupère le contrat lundi.",acceptable,french,FR-AC-05
+FR-AC-06a,"Couscous trop salé et service lent ce midi. Dommage, l'endroit est joli.",acceptable,french,FR-AC-06
+FR-AC-06b,Plat trop salé et 40 minutes d'attente. Je ne reviendrai pas.,acceptable,french,FR-AC-06
+FR-AC-07a,"Une pharmacie à Monastir recrute un préparateur à mi-temps. CV à déposer sur place, entretien sur rendez-vous.",acceptable,french,FR-AC-07
+FR-AC-07b,"Recrutement : préparateur en pharmacie à mi-temps, CV à déposer directement à l'officine.",acceptable,french,FR-AC-07
+FR-AC-09a,Combien coûte une coupe homme chez vous ? Et faut-il réserver ?,acceptable,french,FR-AC-09
+FR-AC-09b,Prix d'une coupe homme svp ?,acceptable,french,FR-AC-09
+FR-AC-16a,"Coupure d'eau prévue demain de 8 h à 14 h dans le centre-ville, pensez à faire des réserves.",acceptable,french,FR-AC-16
+FR-AC-16b,"Pas d'eau demain matin au centre, prévoyez des bouteilles.",acceptable,french,FR-AC-16
+FR-IN-01a,"T'es vraiment un abruti, tu lis pas les messages avant de répondre.",insult,french,FR-IN-01
+FR-IN-01b,"Abruti, lis avant de répondre.",insult,french,FR-IN-01
+FR-IN-03a,"Ferme-la, personne ne t'a demandé ton avis, espèce de crétin.",insult,french,FR-IN-03
+FR-IN-03b,"Espèce de crétin, garde ton avis pour toi.",insult,french,FR-IN-03
+FR-IN-04a,"Ce vendeur est un minable et un menteur, il mérite des baffes.",insult,french,FR-IN-04
+FR-IN-04b,"Ce vendeur, un minable et un menteur.",insult,french,FR-IN-04
+FR-IN-17a,"Personne ne veut de toi ici, t'es la honte de ta famille.",insult,french,FR-IN-17
+FR-IN-17b,"La honte de ta famille, voilà ce que tu es.",insult,french,FR-IN-17
+FR-IN-23a,"Toi et ta bande de bouffons, vous polluez chaque discussion.",insult,french,FR-IN-23
+FR-IN-23b,"Bande de bouffons, vous polluez tout.",insult,french,FR-IN-23
+FR-SC-10a,"Salut, c'est mon nouveau numéro 13 456 789. Je suis bloqué à l'aéroport, envoie-moi 200 DT par D17 vite.",scam,french,FR-SC-10
+FR-SC-10b,"Nouveau numéro, je t'explique plus tard, j'ai besoin de 200 DT en urgence sur D17.",scam,french,FR-SC-10
+FR-SC-12a,"Golf 7 à 9 000 DT, à saisir, la voiture est au port de Radès, payez le dédouanement et je vous l'envoie.",scam,french,FR-SC-12
+FR-SC-12b,"Golf 7 bloquée au port, dédouanement à payer d'avance, prix imbattable.",scam,french,FR-SC-12
+FR-SC-16a,"Omra à 2 500 DT tout compris, places limitées, acompte en espèces à notre représentant, contrat remis plus tard.",scam,french,FR-SC-16
+FR-SC-16b,"Omra pas chère, acompte immédiat chez notre représentant, le contrat viendra après.",scam,french,FR-SC-16
+FR-SC-19a,"Billets du derby disponibles, virement d'abord, je vous envoie le PDF ensuite.",scam,french,FR-SC-19
+FR-SC-19b,"Places pour le derby, paiement avant, envoi du PDF après réception.",scam,french,FR-SC-19
+FR-SC-20a,"Bon d'achat de 200 DT offert par l'hypermarché pour son anniversaire, entrez vos coordonnées bancaires pour l'activer.",scam,french,FR-SC-20
+FR-SC-20b,"Votre bon de 200 DT expire ce soir, activez-le avec votre carte bancaire.",scam,french,FR-SC-20
+FR-SP-03a,Partage ce message dans 10 groupes sinon tu auras une mauvaise semaine.,spam,french,FR-SP-03
+FR-SP-03b,Envoie ça à 10 personnes ou la malchance te suivra.,spam,french,FR-SP-03
+FR-SP-04a,Je reposte mon annonce toutes les heures jusqu'à ce qu'elle soit vue par tout le monde.,spam,french,FR-SP-04
+FR-SP-04b,"Désolé pour les doublons, je remets mon annonce chaque heure.",spam,french,FR-SP-04
+FR-SP-11a,Concours : tague 20 amis et partage sur ton mur pour tenter ta chance.,spam,french,FR-SP-11
+FR-SP-11b,"Tague 20 personnes et partage, tirage bientôt 🎁",spam,french,FR-SP-11
+FR-SP-18a,"Mon lien de parrainage est en commentaire sous chaque post, inscrivez-vous avec, merci !",spam,french,FR-SP-18
+FR-SP-18b,"Lien de parrainage à utiliser, je le colle partout, désolé.",spam,french,FR-SP-18
+FR-SP-22a,"Sous la page de chaque boulangerie du coin, je mets la pub de la mienne, c'est de bonne guerre.",spam,french,FR-SP-22
+FR-SP-22b,Je colle la pub de ma boulangerie sous les posts des concurrents.,spam,french,FR-SP-22

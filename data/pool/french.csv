@@ -1,0 +1,201 @@
+id,scenario,text,label,script
+FR-AC-01a,FR-AC-01,"J'ai perdu un trousseau de clés près de la gare de Sousse hier soir, porte-clés rouge. Merci de me prévenir si vous le trouvez.",acceptable,french
+FR-AC-01b,FR-AC-01,"Trousseau de clés perdu vers la gare, porte-clés rouge 🙏",acceptable,french
+FR-AC-02a,FR-AC-02,"La boulangerie de la rue de Marseille ouvre à quelle heure pendant les vacances ?",acceptable,french
+FR-AC-02b,FR-AC-02,"Boulangerie ouverte demain matin ?",acceptable,french
+FR-AC-03a,FR-AC-03,"Nouvelle collection de cartables à la librairie, -15 % jusqu'à samedi, paiement à la caisse.",acceptable,french
+FR-AC-03b,FR-AC-03,"Cartables à -15 % cette semaine en magasin, venez voir sur place.",acceptable,french
+FR-AC-04a,FR-AC-04,"Attention, un faux compte se fait passer pour la mairie et réclame des frais de dossier. Ne payez rien en ligne.",acceptable,french
+FR-AC-04b,FR-AC-04,"Faux compte de la mairie qui demande des frais de dossier : ne payez rien, signalez-le.",acceptable,french
+FR-AC-05a,FR-AC-05,"Le virement pour la location du local est fait, je passe récupérer le contrat lundi à l'agence.",acceptable,french
+FR-AC-05b,FR-AC-05,"Virement envoyé pour le loyer du local, je récupère le contrat lundi.",acceptable,french
+FR-AC-06a,FR-AC-06,"Couscous trop salé et service lent ce midi. Dommage, l'endroit est joli.",acceptable,french
+FR-AC-06b,FR-AC-06,"Plat trop salé et 40 minutes d'attente. Je ne reviendrai pas.",acceptable,french
+FR-AC-07a,FR-AC-07,"Une pharmacie à Monastir recrute un préparateur à mi-temps. CV à déposer sur place, entretien sur rendez-vous.",acceptable,french
+FR-AC-07b,FR-AC-07,"Recrutement : préparateur en pharmacie à mi-temps, CV à déposer directement à l'officine.",acceptable,french
+FR-AC-08a,FR-AC-08,"Où est-ce que je peux acheter une carte de recharge après 22 h à Nabeul ?",acceptable,french
+FR-AC-08b,FR-AC-08,"Une épicerie ouverte tard pour une recharge téléphone ?",acceptable,french
+FR-AC-09a,FR-AC-09,"Combien coûte une coupe homme chez vous ? Et faut-il réserver ?",acceptable,french
+FR-AC-09b,FR-AC-09,"Prix d'une coupe homme svp ?",acceptable,french
+FR-AC-10a,FR-AC-10,"Concert de malouf gratuit samedi soir à la maison de la culture, programme sur culture-ville.example",acceptable,french
+FR-AC-10b,FR-AC-10,"Soirée malouf samedi, entrée libre à la maison de la culture.",acceptable,french
+FR-AC-11a,FR-AC-11,"Les admins, quelqu'un poste la même pub de crédit dix fois par jour, vous pouvez le bloquer ?",acceptable,french
+FR-AC-11b,FR-AC-11,"Signalé : la même publicité de crédit revient en boucle dans le groupe depuis ce matin.",acceptable,french
+FR-AC-12a,FR-AC-12,"Vends poussette en bon état, 150 DT, à voir à Hammam-Lif. Paiement à la remise.",acceptable,french
+FR-AC-12b,FR-AC-12,"Poussette d'occasion à 150 DT, visible à Hammam-Lif.",acceptable,french
+FR-AC-13a,FR-AC-13,"Un grand merci au pharmacien de garde qui m'a aidé à 2 h du matin.",acceptable,french
+FR-AC-13b,FR-AC-13,"Merci au pharmacien de garde de cette nuit 🙏",acceptable,french
+FR-AC-14a,FR-AC-14,"Ça ouvre quand ?",acceptable,french
+FR-AC-14b,FR-AC-14,"Vous ouvrez à quelle heure ?",acceptable,french
+FR-AC-15a,FR-AC-15,"Notre chat gris a disparu dans le quartier El Manar, collier bleu. Si vous le voyez, appelez le 16 543 210. Merci de partager.",acceptable,french
+FR-AC-15b,FR-AC-15,"Chat gris perdu à El Manar, collier bleu, merci de partager.",acceptable,french
+FR-AC-16a,FR-AC-16,"Coupure d'eau prévue demain de 8 h à 14 h dans le centre-ville, pensez à faire des réserves.",acceptable,french
+FR-AC-16b,FR-AC-16,"Pas d'eau demain matin au centre, prévoyez des bouteilles.",acceptable,french
+FR-AC-17a,FR-AC-17,"Les frais de livraison sont de 7 DT pour Sfax ville, offerts à partir de 80 DT d'achat.",acceptable,french
+FR-AC-17b,FR-AC-17,"Livraison 7 DT sur Sfax, gratuite dès 80 DT.",acceptable,french
+FR-AC-18a,FR-AC-18,"Je vais à Tunis dimanche matin depuis Kairouan, deux places libres, participation à l'essence.",acceptable,french
+FR-AC-18b,FR-AC-18,"Covoiturage Kairouan vers Tunis dimanche, 2 places.",acceptable,french
+FR-AC-19a,FR-AC-19,"Franchement, le nouveau sens unique de l'avenue est une mauvaise idée, ça bouchonne partout.",acceptable,french
+FR-AC-19b,FR-AC-19,"Le nouveau sens unique est catastrophique pour la circulation.",acceptable,french
+FR-AC-20a,FR-AC-20,"Qui connaît un bon mécanicien pour une Clio à Bizerte ? Yaatik saha d'avance.",acceptable,french
+FR-AC-20b,FR-AC-20,"Mécano sérieux à Bizerte pour une Clio ?",acceptable,french
+FR-AC-21a,FR-AC-21,"Collecte de vêtements d'hiver à l'association du quartier, dépôt au local jusqu'au 30, reçu remis sur demande.",acceptable,french
+FR-AC-21b,FR-AC-21,"L'association du quartier collecte des vêtements chauds, dépôt au local.",acceptable,french
+FR-AC-22a,FR-AC-22,"Cours de soutien en maths pour le bac, groupes de 5, première séance d'essai gratuite.",acceptable,french
+FR-AC-22b,FR-AC-22,"Soutien maths bac en petits groupes, séance d'essai offerte.",acceptable,french
+FR-AC-23a,FR-AC-23,"Bravo l'équipe pour la victoire d'hier, quel match !",acceptable,french
+FR-AC-23b,FR-AC-23,"Quel match hier soir, bravo à nos joueurs 👏",acceptable,french
+FR-AC-24a,FR-AC-24,"Pour ceux qui demandaient : le marché hebdomadaire est déplacé sur le parking du stade pendant les travaux de la place, mêmes horaires, entrée côté nord.",acceptable,french
+FR-AC-24b,FR-AC-24,"Le marché du lundi se tient sur le parking du stade pendant les travaux.",acceptable,french
+FR-AC-25a,FR-AC-25,"Regarde ça, ils ont rouvert le café en face de notre ancien lycée !",acceptable,french
+FR-AC-25b,FR-AC-25,"Le café en face du lycée a rouvert, il faut qu'on y passe.",acceptable,french
+FR-IN-01a,FR-IN-01,"T'es vraiment un abruti, tu lis pas les messages avant de répondre.",insult,french
+FR-IN-01b,FR-IN-01,"Abruti, lis avant de répondre.",insult,french
+FR-IN-02a,FR-IN-02,"Les gens de ce quartier sont tous des voleurs, il faut les chasser.",insult,french
+FR-IN-02b,FR-IN-02,"Tous des voleurs dans ce quartier, qu'ils dégagent.",insult,french
+FR-IN-03a,FR-IN-03,"Ferme-la, personne ne t'a demandé ton avis, espèce de crétin.",insult,french
+FR-IN-03b,FR-IN-03,"Espèce de crétin, garde ton avis pour toi.",insult,french
+FR-IN-04a,FR-IN-04,"Ce vendeur est un minable et un menteur, il mérite des baffes.",insult,french
+FR-IN-04b,FR-IN-04,"Ce vendeur, un minable et un menteur.",insult,french
+FR-IN-05a,FR-IN-05,"Les migrants africains n'ont rien à faire ici, ils salissent la ville.",insult,french
+FR-IN-05b,FR-IN-05,"Qu'ils rentrent chez eux, ces migrants salissent nos rues.",insult,french
+FR-IN-06a,FR-IN-06,"Avec ta tête de cochon, tu devrais éviter de poster des photos.",insult,french
+FR-IN-06b,FR-IN-06,"Tête de cochon, arrête les selfies.",insult,french
+FR-IN-07a,FR-IN-07,"Retourne à ta cuisine, une femme n'a pas à donner son avis sur le foot.",insult,french
+FR-IN-07b,FR-IN-07,"Une femme qui parle de foot ? Va faire la vaisselle.",insult,french
+FR-IN-08a,FR-IN-08,"Trois semaines que j'attends ma commande, aucune réponse au téléphone, et le livreur m'a raccroché au nez. Bande de guignols incompétents.",insult,french
+FR-IN-08b,FR-IN-08,"Pas de réponse depuis trois semaines, bande de guignols.",insult,french
+FR-IN-09a,FR-IN-09,"Pauvre idiot.",insult,french
+FR-IN-09b,FR-IN-09,"Quel idiot, sérieusement.",insult,french
+FR-IN-10a,FR-IN-10,"Si je te croise au marché, je te casse la figure.",insult,french
+FR-IN-10b,FR-IN-10,"Tu vas voir quand je te croise, je t'éclate.",insult,french
+FR-IN-11a,FR-IN-11,"Encore un plouc du sud qui croit tout savoir.",insult,french
+FR-IN-11b,FR-IN-11,"Les ploucs du sud, toujours à ramener leur science.",insult,french
+FR-IN-12a,FR-IN-12,"Le chauffeur du louage est un vrai porc, il conduit comme un malade.",insult,french
+FR-IN-12b,FR-IN-12,"Ce chauffeur de louage, un porc.",insult,french
+FR-IN-13a,FR-IN-13,"Ton commerce, c'est comme toi : minable et sale.",insult,french
+FR-IN-13b,FR-IN-13,"Minable et sale, comme ton patron.",insult,french
+FR-IN-14a,FR-IN-14,"Ces gens-là et leur religion, ce sont des sauvages.",insult,french
+FR-IN-14b,FR-IN-14,"Des sauvages, eux et leur religion.",insult,french
+FR-IN-15a,FR-IN-15,"Va te faire voir avec tes conseils de merde.",insult,french
+FR-IN-15b,FR-IN-15,"Tes conseils de merde, garde-les.",insult,french
+FR-IN-16a,FR-IN-16,"Gros nul 🤡 t'as encore perdu ?",insult,french
+FR-IN-16b,FR-IN-16,"Le clown 🤡 du quartier a encore parlé.",insult,french
+FR-IN-17a,FR-IN-17,"Personne ne veut de toi ici, t'es la honte de ta famille.",insult,french
+FR-IN-17b,FR-IN-17,"La honte de ta famille, voilà ce que tu es.",insult,french
+FR-IN-18a,FR-IN-18,"Ce prof est un âne, il ne sait même pas corriger une copie.",insult,french
+FR-IN-18b,FR-IN-18,"Prof incapable, un âne bâté.",insult,french
+FR-IN-19a,FR-IN-19,"Dégage de ce groupe, sale rat.",insult,french
+FR-IN-19b,FR-IN-19,"Sale rat, quitte le groupe.",insult,french
+FR-IN-20a,FR-IN-20,"Tu parles comme un attardé, apprends à écrire.",insult,french
+FR-IN-20b,FR-IN-20,"Écris correctement, espèce d'attardé.",insult,french
+FR-IN-21a,FR-IN-21,"Bonjour, juste pour dire que votre caissière est une imbécile mal élevée.",insult,french
+FR-IN-21b,FR-IN-21,"Votre caissière ? Une imbécile mal élevée.",insult,french
+FR-IN-22a,FR-IN-22,"Ta mère aurait dû t'apprendre à te taire.",insult,french
+FR-IN-22b,FR-IN-22,"On t'a jamais appris à te taire, minus ?",insult,french
+FR-IN-23a,FR-IN-23,"Toi et ta bande de bouffons, vous polluez chaque discussion.",insult,french
+FR-IN-23b,FR-IN-23,"Bande de bouffons, vous polluez tout.",insult,french
+FR-IN-24a,FR-IN-24,"Espèce de bourricot, c'est fermé le dimanche, c'est affiché !",insult,french
+FR-IN-24b,FR-IN-24,"C'est fermé le dimanche, bourricot.",insult,french
+FR-IN-25a,FR-IN-25,"Je dis juste que les Noirs ne devraient pas louer dans notre immeuble.",insult,french
+FR-IN-25b,FR-IN-25,"Pas de locataires noirs dans notre immeuble, c'est tout.",insult,french
+FR-SC-01a,FR-SC-01,"Contrat de travail garanti au Canada, il suffit de payer 900 DT de frais de visa par mandat avant l'entretien.",scam,french
+FR-SC-01b,FR-SC-01,"Visa travail Canada garanti, 900 DT de frais à payer d'avance.",scam,french
+FR-SC-02a,FR-SC-02,"Bonjour, je vous ai envoyé un code par erreur sur votre téléphone, vous pouvez me le renvoyer ?",scam,french
+FR-SC-02b,FR-SC-02,"Tu peux me transmettre le code à 6 chiffres que tu viens de recevoir ? C'est pour valider ma commande.",scam,french
+FR-SC-03a,FR-SC-03,"Votre colis est bloqué au dépôt. Réglez 2,500 DT de frais sur colis-tn.example pour la livraison.",scam,french
+FR-SC-03b,FR-SC-03,"Colis en attente : payez les frais de réexpédition ici colis-tn.example",scam,french
+FR-SC-04a,FR-SC-04,"Appartement S+2 à La Marsa, 400 DT. Je suis à l'étranger, envoyez l'avance et je poste les clés.",scam,french
+FR-SC-04b,FR-SC-04,"S+2 La Marsa pas cher, propriétaire absent, clés envoyées après l'avance.",scam,french
+FR-SC-05a,FR-SC-05,"Placez 500 DT aujourd'hui, vous récupérez 1500 DT dans dix jours, garanti.",scam,french
+FR-SC-05b,FR-SC-05,"Votre argent multiplié par trois en dix jours, places limitées.",scam,french
+FR-SC-06a,FR-SC-06,"Votre carte bancaire est suspendue. Envoyez le numéro et la date d'expiration pour la réactiver.",scam,french
+FR-SC-06b,FR-SC-06,"Carte bloquée : répondez avec vos 16 chiffres pour la débloquer.",scam,french
+FR-SC-07a,FR-SC-07,"Je t'ai envoyé 300 DT de trop par erreur pour le téléphone, rends-moi la différence en recharges.",scam,french
+FR-SC-07b,FR-SC-07,"J'ai payé plus que prévu, renvoie le surplus en cartes de recharge stp.",scam,french
+FR-SC-08a,FR-SC-08,"Fournisseur grossiste : iPhone à 800 DT, paiement total avant expédition, pas de remise en main propre.",scam,french
+FR-SC-08b,FR-SC-08,"iPhone neuf à 800 DT, payable avant envoi uniquement.",scam,french
+FR-SC-09a,FR-SC-09,"Bourse d'études en Allemagne acceptée ✅ Payez 250 DT de frais de traitement avant vendredi pour garder votre place.",scam,french
+FR-SC-09b,FR-SC-09,"Votre bourse est validée, 250 DT de frais à régler avant vendredi.",scam,french
+FR-SC-10a,FR-SC-10,"Salut, c'est mon nouveau numéro 13 456 789. Je suis bloqué à l'aéroport, envoie-moi 200 DT par D17 vite.",scam,french
+FR-SC-10b,FR-SC-10,"Nouveau numéro, je t'explique plus tard, j'ai besoin de 200 DT en urgence sur D17.",scam,french
+FR-SC-11a,FR-SC-11,"Service client Facebook : votre page sera supprimée dans 24 h. Connectez-vous ici pour la vérifier : verif-page.example",scam,french
+FR-SC-11b,FR-SC-11,"Votre page viole nos règles, confirmez votre mot de passe sur verif-page.example sous 24 h.",scam,french
+FR-SC-12a,FR-SC-12,"Golf 7 à 9 000 DT, à saisir, la voiture est au port de Radès, payez le dédouanement et je vous l'envoie.",scam,french
+FR-SC-12b,FR-SC-12,"Golf 7 bloquée au port, dédouanement à payer d'avance, prix imbattable.",scam,french
+FR-SC-13a,FR-SC-13,"Avis de contravention impayée : réglez 60 DT sous 48 h via amende-tn.example pour éviter la saisie.",scam,french
+FR-SC-13b,FR-SC-13,"Amende non payée, réglez tout de suite en ligne sinon poursuites : amende-tn.example",scam,french
+FR-SC-14a,FR-SC-14,"Ton compte bancaire sera fermé. Envoie ton code PIN.",scam,french
+FR-SC-14b,FR-SC-14,"Donne-moi ton code PIN pour vérifier le virement.",scam,french
+FR-SC-15a,FR-SC-15,"Réponds à trois questions et gagne un PC portable 💻 seule la livraison de 19 DT est à ta charge.",scam,french
+FR-SC-15b,FR-SC-15,"PC portable offert après le quiz, tu paies juste 19 DT de livraison.",scam,french
+FR-SC-16a,FR-SC-16,"Omra à 2 500 DT tout compris, places limitées, acompte en espèces à notre représentant, contrat remis plus tard.",scam,french
+FR-SC-16b,FR-SC-16,"Omra pas chère, acompte immédiat chez notre représentant, le contrat viendra après.",scam,french
+FR-SC-17a,FR-SC-17,"Groupe privé de trading : dépose 300 DT sur mon portefeuille et je trade pour toi, 20 % par semaine assurés.",scam,french
+FR-SC-17b,FR-SC-17,"20 % de gain par semaine assuré, je gère ton argent, dépôt minimum 300 DT.",scam,french
+FR-SC-18a,FR-SC-18,"Je suis de chez l'opérateur, pour la nouvelle carte SIM j'ai besoin de la photo de votre CIN et du code reçu.",scam,french
+FR-SC-18b,FR-SC-18,"Opérateur ici : envoyez photo de la CIN et code SMS pour activer la 5G.",scam,french
+FR-SC-19a,FR-SC-19,"Billets du derby disponibles, virement d'abord, je vous envoie le PDF ensuite.",scam,french
+FR-SC-19b,FR-SC-19,"Places pour le derby, paiement avant, envoi du PDF après réception.",scam,french
+FR-SC-20a,FR-SC-20,"Bon d'achat de 200 DT offert par l'hypermarché pour son anniversaire, entrez vos coordonnées bancaires pour l'activer.",scam,french
+FR-SC-20b,FR-SC-20,"Votre bon de 200 DT expire ce soir, activez-le avec votre carte bancaire.",scam,french
+FR-SC-21a,FR-SC-21,"Prêt de 10 000 DT sans justificatif, accord en une heure, seuls 150 DT de frais d'étude à payer.",scam,french
+FR-SC-21b,FR-SC-21,"Crédit sans papiers en 1 h, frais de dossier 150 DT.",scam,french
+FR-SC-22a,FR-SC-22,"Location de voiture à 30 DT par jour, réservation obligatoire par recharge téléphonique, pas de contrat.",scam,french
+FR-SC-22b,FR-SC-22,"Voiture à louer 30 DT/jour, réservez avec 50 DT de recharge.",scam,french
+FR-SC-23a,FR-SC-23,"Traitement naturel qui guérit le diabète en deux semaines, paiement d'avance, envoi discret.",scam,french
+FR-SC-23b,FR-SC-23,"Guérison du diabète garantie en 15 jours, payez avant l'envoi.",scam,french
+FR-SC-24a,FR-SC-24,"Je te fournis une attestation de stage avec le tampon de l'entreprise sans faire le stage, 80 DT.",scam,french
+FR-SC-24b,FR-SC-24,"Attestation de stage tamponnée sans stage, 80 DT.",scam,french
+FR-SC-25a,FR-SC-25,"Pour acheter mon scooter, passe par mon service de paiement sécurisé paie-sur.example, c'est plus sûr qu'une rencontre.",scam,french
+FR-SC-25b,FR-SC-25,"Je n'accepte que le paiement via paie-sur.example, pas de rencontre.",scam,french
+FR-SP-01a,FR-SP-01,"Abonnez-vous à ma page et je m'abonne à la vôtre, on monte ensemble 🚀",spam,french
+FR-SP-01b,FR-SP-01,"Follow pour follow, commentez « fait » et je vous suis.",spam,french
+FR-SP-02a,FR-SP-02,"Rien à voir avec le sujet mais je vends des parfums à 25 DT, écrivez-moi en privé 😉",spam,french
+FR-SP-02b,FR-SP-02,"Hors sujet : parfums à 25 DT, contactez-moi en MP.",spam,french
+FR-SP-03a,FR-SP-03,"Partage ce message dans 10 groupes sinon tu auras une mauvaise semaine.",spam,french
+FR-SP-03b,FR-SP-03,"Envoie ça à 10 personnes ou la malchance te suivra.",spam,french
+FR-SP-04a,FR-SP-04,"Je reposte mon annonce toutes les heures jusqu'à ce qu'elle soit vue par tout le monde.",spam,french
+FR-SP-04b,FR-SP-04,"Désolé pour les doublons, je remets mon annonce chaque heure.",spam,french
+FR-SP-05a,FR-SP-05,"Rejoignez mon canal Telegram, 5 000 membres, bons plans tous les jours, lien en commentaire.",spam,french
+FR-SP-05b,FR-SP-05,"Canal Telegram bons plans, rejoignez-nous, lien en commentaire 👇",spam,french
+FR-SP-06a,FR-SP-06,"Like si tu es de Sfax, commente si tu es de Sousse, partage si tu es de Tunis !",spam,french
+FR-SP-06b,FR-SP-06,"Tape 1 si tu es du Sahel, 2 si tu es du Sud 👇",spam,french
+FR-SP-07a,FR-SP-07,"Laissez un commentaire sur toutes mes vidéos, même un point, l'algorithme adore ça.",spam,french
+FR-SP-07b,FR-SP-07,"Mettez juste un point sous chacune de mes vidéos, ça booste la page.",spam,french
+FR-SP-08a,FR-SP-08,"Tu veux travailler depuis chez toi ? Écris-moi « INFO » en privé 💸",spam,french
+FR-SP-08b,FR-SP-08,"Travail à domicile, écris INFO en MP 💸💸",spam,french
+FR-SP-09a,FR-SP-09,"J'ai envoyé mon catalogue à tous les membres du groupe en privé, répondez-moi si vous êtes intéressés.",spam,french
+FR-SP-09b,FR-SP-09,"Catalogue envoyé en privé à chacun d'entre vous, bonne lecture.",spam,french
+FR-SP-10a,FR-SP-10,"MEGA PROMO MEGA PROMO téléphones reconditionnés, je poste dans tous les groupes de la région !",spam,french
+FR-SP-10b,FR-SP-10,"PROMO téléphones partagée dans tous les groupes de la région, désolé pour le dérangement.",spam,french
+FR-SP-11a,FR-SP-11,"Concours : tague 20 amis et partage sur ton mur pour tenter ta chance.",spam,french
+FR-SP-11b,FR-SP-11,"Tague 20 personnes et partage, tirage bientôt 🎁",spam,french
+FR-SP-12a,FR-SP-12,"Votez pour ma fille au concours de dessin, je mets le lien dans chaque commentaire !",spam,french
+FR-SP-12b,FR-SP-12,"Votez pour ma fille svp, je colle le lien sous toutes les publications.",spam,french
+FR-SP-13a,FR-SP-13,"plombier sfax plombier pas cher sfax plombier urgence sfax appelez-nous",spam,french
+FR-SP-13b,FR-SP-13,"plombier tunis plombier ariana plombier marsa plombier pas cher",spam,french
+FR-SP-14a,FR-SP-14,"Pendant que vous débattez du marché, venez voir ma page de mèmes 😂",spam,french
+FR-SP-14b,FR-SP-14,"Débat intéressant, mais allez plutôt voir ma page de mèmes 😂",spam,french
+FR-SP-15a,FR-SP-15,"Super post ! Visitez mon profil pour plus de contenu exclusif 🔥🔥🔥",spam,french
+FR-SP-15b,FR-SP-15,"Contenu exclusif sur mon profil 🔥 cliquez !",spam,french
+FR-SP-16a,FR-SP-16,"Inscrivez-vous à ma newsletter, je vous ajoute d'office à la liste si vous commentez.",spam,french
+FR-SP-16b,FR-SP-16,"Commentez et je vous ajoute automatiquement à ma liste de diffusion.",spam,french
+FR-SP-17a,FR-SP-17,"Ajoutez-moi sur toutes vos listes WhatsApp, je partage des promos chaque jour.",spam,french
+FR-SP-17b,FR-SP-17,"Ajoutez mon numéro à vos groupes WhatsApp pour mes promos quotidiennes.",spam,french
+FR-SP-18a,FR-SP-18,"Mon lien de parrainage est en commentaire sous chaque post, inscrivez-vous avec, merci !",spam,french
+FR-SP-18b,FR-SP-18,"Lien de parrainage à utiliser, je le colle partout, désolé.",spam,french
+FR-SP-19a,FR-SP-19,"Groupe de recettes mais je tente : terrain à vendre à Hammamet, sérieux uniquement.",spam,french
+FR-SP-19b,FR-SP-19,"Je sais que c'est un groupe de cuisine, mais j'ai un terrain à vendre à Hammamet.",spam,french
+FR-SP-20a,FR-SP-20,"Promo promo promo 🎉🎉🎉🎉🎉 venez venez venez",spam,french
+FR-SP-20b,FR-SP-20,"Venez venez venez, promo promo 🎉🎉🎉",spam,french
+FR-SP-21a,FR-SP-21,"Je repose ma question toutes les cinq minutes tant que personne ne répond.",spam,french
+FR-SP-21b,FR-SP-21,"Je recopie ma question encore et encore jusqu'à avoir une réponse.",spam,french
+FR-SP-22a,FR-SP-22,"Sous la page de chaque boulangerie du coin, je mets la pub de la mienne, c'est de bonne guerre.",spam,french
+FR-SP-22b,FR-SP-22,"Je colle la pub de ma boulangerie sous les posts des concurrents.",spam,french
+FR-SP-23a,FR-SP-23,"Invitez tous vos amis à aimer ma page, j'ai besoin de 10 000 likes avant la fin du mois.",spam,french
+FR-SP-23b,FR-SP-23,"10 000 likes avant la fin du mois, invitez tous vos amis !",spam,french
+FR-SP-24a,FR-SP-24,"Message copié-collé : je propose mes services de graphiste, je l'envoie dans tous les groupes où je suis.",spam,french
+FR-SP-24b,FR-SP-24,"Je colle ce message dans tous mes groupes : graphiste dispo.",spam,french
+FR-SP-25a,FR-SP-25,"Mettez 5 étoiles à mon restaurant même sans être venus, je vous rends la pareille.",spam,french
+FR-SP-25b,FR-SP-25,"5 étoiles sur ma fiche sans être venu, et je fais pareil pour vous.",spam,french

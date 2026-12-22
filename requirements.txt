@@ -1,0 +1,7 @@
+# Versions figées pour reproduire exactement les scores du README.
+# Étapes 1 et 2 : bibliothèque standard uniquement.
+# Étape 3 (modèle TF-IDF + régression logistique) :
+scikit-learn==1.10.0
+joblib==1.6.0
+numpy==2.5.5
+scipy==1.18.1

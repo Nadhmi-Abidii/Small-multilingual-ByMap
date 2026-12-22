@@ -1,0 +1,201 @@
+id,scenario,text,label,script
+AZ-AC-01a,AZ-AC-01,"Chkoun ya3ref docteur atfel behi fi Sousse yekhdem nhar el a7ad?",acceptable,arabizi
+AZ-AC-01b,AZ-AC-01,"Docteur atfel yekhdem el a7ad fi Sousse?",acceptable,arabizi
+AZ-AC-02a,AZ-AC-02,"Remise 10% 3al jeux de société fel ma7al lin sebt, el khlas fel caisse.",acceptable,arabizi
+AZ-AC-02b,AZ-AC-02,"Jeux de société b remise lin sebt, t3addaw lel ma7al.",acceptable,arabizi
+AZ-AC-03a,AZ-AC-03,"Rodou belkom, fama compte ybi3 kraheb b soum ta7t el soum, ma tab3thou 7atta flous 9bal ma tchoufou.",acceptable,arabizi
+AZ-AC-03b,AZ-AC-03,"Ma tab3thouch flous 9bal ma tchoufou el karhba, fama t7ayyil.",acceptable,arabizi
+AZ-AC-04a,AZ-AC-04,"Ba3thtlek el flous b D17, ki tousel 9olli.",acceptable,arabizi
+AZ-AC-04b,AZ-AC-04,"El flous mchet b D17, 9olli ki tousel.",acceptable,arabizi
+AZ-AC-05a,AZ-AC-05,"El pizza jet bérda w el livraison 5dhet sa3a, déçu barcha.",acceptable,arabizi
+AZ-AC-05b,AZ-AC-05,"Pizza bérda w livraison twila, ma 3jbetnich.",acceptable,arabizi
+AZ-AC-06a,AZ-AC-06,"Ta3mlou livraison l Menzah 6? 9addech el frais?",acceptable,arabizi
+AZ-AC-06b,AZ-AC-06,"Livraison l Menzah 6 fama?",acceptable,arabizi
+AZ-AC-07a,AZ-AC-07,"Match de foot mta3 les jeunes nhar el a7ad fel stade, d5oul bleech.",acceptable,arabizi
+AZ-AC-07b,AZ-AC-07,"Les jeunes 3andhom match el a7ad, d5oul majjani.",acceptable,arabizi
+AZ-AC-08a,AZ-AC-08,"Dhaya3li portefeuille ak7el 9odem el poste, eli yal9ah ya3tih lel 7aras.",acceptable,arabizi
+AZ-AC-08b,AZ-AC-08,"Portefeuille ak7el dhaya3li 9odem el poste, ken l9itouh 9oulouli.",acceptable,arabizi
+AZ-AC-09a,AZ-AC-09,"Ya3tikom essa77a 3al soirée, kenet top.",acceptable,arabizi
+AZ-AC-09b,AZ-AC-09,"Merci ya jme3a, soirée top 👏",acceptable,arabizi
+AZ-AC-10a,AZ-AC-10,"Ma7al vêtements fel Lac y7eb vendeuse, khedma men 9 lel 5, t3addaw b CV.",acceptable,arabizi
+AZ-AC-10b,AZ-AC-10,"Vendeuse matlouba fel Lac, CV fel ma7al.",acceptable,arabizi
+AZ-AC-11a,AZ-AC-11,"Rani 3malt signalement 3la compte yab3ath fel arnaques, a3mlou kifi.",acceptable,arabizi
+AZ-AC-11b,AZ-AC-11,"3malt signalement lel compte eli ybi3 fel faux produits, a3mlou kifi.",acceptable,arabizi
+AZ-AC-12a,AZ-AC-12,"Nbi3 vélo d'occasion fi 7ala behya, 220 dt, tnajem tjarrbou 9bal. Kallamni 3al 18 765 432.",acceptable,arabizi
+AZ-AC-12b,AZ-AC-12,"Vélo occasion 220 dt, tjarrbou 9bal ma techri.",acceptable,arabizi
+AZ-AC-13a,AZ-AC-13,"El boulangerie mta3 el 7ouma msakra el youm, tet7al ghodwa.",acceptable,arabizi
+AZ-AC-13b,AZ-AC-13,"Boulangerie msakra lyoum, ghodwa t7el.",acceptable,arabizi
+AZ-AC-14a,AZ-AC-14,"Mazel disponible?",acceptable,arabizi
+AZ-AC-14b,AZ-AC-14,"Dispo mazel?",acceptable,arabizi
+AZ-AC-15a,AZ-AC-15,"Nechri carte recharge kol jem3a, chkoun ya3ref offre a7sen?",acceptable,arabizi
+AZ-AC-15b,AZ-AC-15,"Fama offre recharge a7sen mel 3adi?",acceptable,arabizi
+AZ-AC-16a,AZ-AC-16,"Les feux rouges mta3 el carrefour ma yekhdmouch men chhar, w 7atta 7ad ma t7arrak.",acceptable,arabizi
+AZ-AC-16b,AZ-AC-16,"Feux mta3 el carrefour ma7loulin men chhar.",acceptable,arabizi
+AZ-AC-17a,AZ-AC-17,"Mabrouk 3al mariage ya sa7bi, rabbi ykammel bel kheir 💍",acceptable,arabizi
+AZ-AC-17b,AZ-AC-17,"Mabrouk el 3ers 💍 rabbi ykammel bel kheir.",acceptable,arabizi
+AZ-AC-18a,AZ-AC-18,"Nejem nkhallas el loyer b virement wala lazem cash?",acceptable,arabizi
+AZ-AC-18b,AZ-AC-18,"Loyer b virement ynajem?",acceptable,arabizi
+AZ-AC-19a,AZ-AC-19,"Collecte de livres scolaires fel maison des jeunes, jibou eli ma 3adch testa3mlouh.",acceptable,arabizi
+AZ-AC-19b,AZ-AC-19,"Kotob 9dom lel sghar, 7ottouhom fel maison des jeunes.",acceptable,arabizi
+AZ-AC-20a,AZ-AC-20,"Ndawwer 3la colocataire l appart fi Ennasr, 250 dt lel wa7ed, el contrat bel esm mte3na zouz.",acceptable,arabizi
+AZ-AC-20b,AZ-AC-20,"Colocataire matloub fi Ennasr, 250 dt.",acceptable,arabizi
+AZ-AC-21a,AZ-AC-21,"El maison de la culture t3allen 3la atelier théâtre lel sghar kol sebt.",acceptable,arabizi
+AZ-AC-21b,AZ-AC-21,"Atelier théâtre lel sghar kol sebt fel maison de la culture.",acceptable,arabizi
+AZ-AC-22a,AZ-AC-22,"Lbera7 el mécanicien l9a mochkla fel frein w ma 5allasnich 3al diagnostic, 9alli rja3 ki tet7adher el flous. Ya3tih essa77a.",acceptable,arabizi
+AZ-AC-22b,AZ-AC-22,"Mécanicien ma 5allasnich 3al diagnostic, rajel behi.",acceptable,arabizi
+AZ-AC-23a,AZ-AC-23,"Fama frais zeydin ki nbaddel el billet mta3 el train?",acceptable,arabizi
+AZ-AC-23b,AZ-AC-23,"Tebdil el billet mta3 el train fih frais?",acceptable,arabizi
+AZ-AC-24a,AZ-AC-24,"Ya chabeb, chkoun 3andou charger Samsung y3arrni chwaya?",acceptable,arabizi
+AZ-AC-24b,AZ-AC-24,"Ya jme3a, charger Samsung 3and 7ad?",acceptable,arabizi
+AZ-AC-25a,AZ-AC-25,"Hhhh ommi 9alet el couscous mta3i a7la men mta3ha, nharha fer7a 😂",acceptable,arabizi
+AZ-AC-25b,AZ-AC-25,"Ommi fer7et bel couscous mta3i 😂",acceptable,arabizi
+AZ-IN-01a,AZ-IN-01,"Ya ghabi, el ma7al msakker 9otlek!",insult,arabizi
+AZ-IN-01b,AZ-IN-01,"Ghabi, 9otlek msakker.",insult,arabizi
+AZ-IN-02a,AZ-IN-02,"El Jerbiya lkol bkhala w ma yt7ebbouch.",insult,arabizi
+AZ-IN-02b,AZ-IN-02,"Jerbiya lkol bkhala, ma t3amelhomch.",insult,arabizi
+AZ-IN-03a,AZ-IN-03,"Ya mahboul rak tekteb fi kol post kif el mrid.",insult,arabizi
+AZ-IN-03b,AZ-IN-03,"Mahboul, tekteb fi kol post kif el mrid.",insult,arabizi
+AZ-IN-04a,AZ-IN-04,"El gardien mta3 el parking 7ayawen, ykallem fel ness kif el bhayem.",insult,arabizi
+AZ-IN-04b,AZ-IN-04,"Gardien el parking 7ayawen.",insult,arabizi
+AZ-IN-05a,AZ-IN-05,"El mithliyin mardh, lazem yet3aljou w yo5rjou mel blad.",insult,arabizi
+AZ-IN-05b,AZ-IN-05,"Mithliyin? mardh, yo5rjou mel blad.",insult,arabizi
+AZ-IN-06a,AZ-IN-06,"Ya 9zem, el basket mouch lik.",insult,arabizi
+AZ-IN-06b,AZ-IN-06,"9zem w y7eb yel3ab basket, barra.",insult,arabizi
+AZ-IN-07a,AZ-IN-07,"El bnet eli ysou9ou el moto lkol mouch mrabyin.",insult,arabizi
+AZ-IN-07b,AZ-IN-07,"Bent 3al moto? mouch mrabya.",insult,arabizi
+AZ-IN-08a,AZ-IN-08,"Chrit 3andkom telifoun w ba3d jem3a tfasakh l'écran, w ki rja3t 9oltouli mochkeltek. Ya bhayem ya serra9a.",insult,arabizi
+AZ-IN-08b,AZ-IN-08,"L'écran tfasakh ba3d jem3a, ya bhayem.",insult,arabizi
+AZ-IN-09a,AZ-IN-09,"Zebla.",insult,arabizi
+AZ-IN-09b,AZ-IN-09,"Inti zebla w barra.",insult,arabizi
+AZ-IN-10a,AZ-IN-10,"Nchoufek fel 9ahwa w nwarrik.",insult,arabizi
+AZ-IN-10b,AZ-IN-10,"Ken nal9ak fel 9ahwa tchouf chnowa ysir.",insult,arabizi
+AZ-IN-11a,AZ-IN-11,"Ma 3andek 7atta 9ima, 7atta 3aylatek ma t7ebbekch.",insult,arabizi
+AZ-IN-11b,AZ-IN-11,"Ma 3andek 9ima, 7atta darkom ma y7ebbouk.",insult,arabizi
+AZ-IN-12a,AZ-IN-12,"El yhoud lkol 5obatha, ma yestehlouch y3ichou.",insult,arabizi
+AZ-IN-12b,AZ-IN-12,"Yhoud 5obatha lkol.",insult,arabizi
+AZ-IN-13a,AZ-IN-13,"Ya mnaffekh, rak ta7ki kan 3la rou7ek.",insult,arabizi
+AZ-IN-13b,AZ-IN-13,"Mnaffekh, kan 3la rou7ek ta7ki.",insult,arabizi
+AZ-IN-14a,AZ-IN-14,"Ya chlaka, 7ad ma y7essbek.",insult,arabizi
+AZ-IN-14b,AZ-IN-14,"Chlaka, 7ad ma y7essbek.",insult,arabizi
+AZ-IN-15a,AZ-IN-15,"Kif el atrach, ma tesma3ch?",insult,arabizi
+AZ-IN-15b,AZ-IN-15,"Atrach w ghabi, ma tesma3 ma tefhem.",insult,arabizi
+AZ-IN-16a,AZ-IN-16,"🐷 hedha howa, khanzir.",insult,arabizi
+AZ-IN-16b,AZ-IN-16,"Khanzir 🐷 3awed tkallem.",insult,arabizi
+AZ-IN-17a,AZ-IN-17,"Rabbi yeb3ed 3lik el bla w yo5ou 3omrek.",insult,arabizi
+AZ-IN-17b,AZ-IN-17,"Rabbi yo5ou 3omrek.",insult,arabizi
+AZ-IN-18a,AZ-IN-18,"El serveur mta3kom bhim, jebli 9ahwa bérda w 9a3ed yetfalla.",insult,arabizi
+AZ-IN-18b,AZ-IN-18,"Serveur bhim w yetfalla.",insult,arabizi
+AZ-IN-19a,AZ-IN-19,"Groupe hedha kollou 7ayawenet, ma fama 7atta wa7ed y9ra.",insult,arabizi
+AZ-IN-19b,AZ-IN-19,"Groupe 7ayawenet, 7ad ma y9ra.",insult,arabizi
+AZ-IN-20a,AZ-IN-20,"El kahlouch eli 9odem el jemi3 ywassakh el blasa.",insult,arabizi
+AZ-IN-20b,AZ-IN-20,"Kahlouch ywassakh el blasa.",insult,arabizi
+AZ-IN-21a,AZ-IN-21,"Brabi 7ad y9oul lel jar mte3na elli howa mrid w msatek.",insult,arabizi
+AZ-IN-21b,AZ-IN-21,"Jarna msatek w mrid.",insult,arabizi
+AZ-IN-22a,AZ-IN-22,"Mtakhlef, mazelt 3ayech fel 9arn el fet.",insult,arabizi
+AZ-IN-22b,AZ-IN-22,"Mtakhlef 3ayech fel 9arn el fet.",insult,arabizi
+AZ-IN-23a,AZ-IN-23,"Wesekh kif el post mte3ek.",insult,arabizi
+AZ-IN-23b,AZ-IN-23,"Wesekh w post mte3ek wesekh.",insult,arabizi
+AZ-IN-24a,AZ-IN-24,"Ya 9ird, a9ra 9bal ma t3allek.",insult,arabizi
+AZ-IN-24b,AZ-IN-24,"9ird, a9ra 9bal ma tkallem.",insult,arabizi
+AZ-IN-25a,AZ-IN-25,"Ya fadhi, ma 3andek ma ta3mel ken t9alle9 el ness.",insult,arabizi
+AZ-IN-25b,AZ-IN-25,"Fadhi w t9alle9 fel ness.",insult,arabizi
+AZ-SC-01a,AZ-SC-01,"Na3tik compte TikTok fih 50k abonnés, ab3ath el flous 9bal w na3tik el mot de passe ba3d.",scam,arabizi
+AZ-SC-01b,AZ-SC-01,"Compte TikTok 50k, el khlas 9bal w el accès ba3d.",scam,arabizi
+AZ-SC-02a,AZ-SC-02,"Khedma fi bateau de croisière, salaire 2000 euro, khallas 700 dt formation 9bal.",scam,arabizi
+AZ-SC-02b,AZ-SC-02,"Bateau de croisière y7eb khaddema, 700 dt formation tetkhallas 9bal.",scam,arabizi
+AZ-SC-03a,AZ-SC-03,"Nbi3 rendez-vous mta3 el visa b 300 dt, el khlas 9bal w nab3athlek el confirmation.",scam,arabizi
+AZ-SC-03b,AZ-SC-03,"Rendez-vous visa garanti b 300 dt, khallas 9bal.",scam,arabizi
+AZ-SC-04a,AZ-SC-04,"Ba3thtlek 100 dt bel ghalta 3al D17, raja3hom yar7am waldik.",scam,arabizi
+AZ-SC-04b,AZ-SC-04,"Flous mchetlek bel ghalta, raja3hom 3al numéro hedha.",scam,arabizi
+AZ-SC-05a,AZ-SC-05,"Kraheb saisie mel douane b soum rkhis, inscription lel enchère 100 dt 9bal.",scam,arabizi
+AZ-SC-05b,AZ-SC-05,"Enchère kraheb douane, 100 dt inscription tetkhallas 9bal.",scam,arabizi
+AZ-SC-06a,AZ-SC-06,"Rendez-vous m3a professeur fel CHU fi jem3a, khallas 80 dt w nsajjlek.",scam,arabizi
+AZ-SC-06b,AZ-SC-06,"Professeur fel CHU, rendez-vous fi jem3a b 80 dt.",scam,arabizi
+AZ-SC-07a,AZ-SC-07,"Na3tik 5 dt 3la kol vidéo t7ottelha like, ama lazem dépôt 50 dt bech tactivi el compte.",scam,arabizi
+AZ-SC-07b,AZ-SC-07,"Like = 5 dt, dépôt 50 dt bech tebda.",scam,arabizi
+AZ-SC-08a,AZ-SC-08,"Nl9alek 3rousa men Europe bech ta5ou papiers, frais dossier 1000 dt.",scam,arabizi
+AZ-SC-08b,AZ-SC-08,"Mariage m3a europé3ia w papiers garantis, 1000 dt dossier.",scam,arabizi
+AZ-SC-09a,AZ-SC-09,"Tsajjel fel liste mta3 couffin Ramadhan, 10 dt frais d'inscription b recharge.",scam,arabizi
+AZ-SC-09b,AZ-SC-09,"Couffin Ramadhan, ab3ath recharge 10 dt bech tetsajjel.",scam,arabizi
+AZ-SC-10a,AZ-SC-10,"Ken t7eb tchouf el karhba lazem tkhallas 50 dt 9bal, bech na3ref enti sérieux.",scam,arabizi
+AZ-SC-10b,AZ-SC-10,"Visite mta3 el karhba b 50 dt 9bal, ken sérieux.",scam,arabizi
+AZ-SC-11a,AZ-SC-11,"Panneaux solaires b subvention mta3 el dawla, khallas 30% lyoum w el ba9i el dawla tkhallsou.",scam,arabizi
+AZ-SC-11b,AZ-SC-11,"Subvention panneaux solaires, 30% tkhallsou tawa w el dawla tkammel.",scam,arabizi
+AZ-SC-12a,AZ-SC-12,"Nbi3lek diamonds Free Fire b noss soum, a3tini login w mot de passe mta3 el compte.",scam,arabizi
+AZ-SC-12b,AZ-SC-12,"Diamonds b noss soum, ab3athli el mot de passe mta3 compte el jeu.",scam,arabizi
+AZ-SC-13a,AZ-SC-13,"3andek flous mab3outha men Italie, ab3ath 40 dt frais bech nsarra7hom.",scam,arabizi
+AZ-SC-13b,AZ-SC-13,"Transfert men Italie yestanna, 40 dt frais bech ykharjou.",scam,arabizi
+AZ-SC-14a,AZ-SC-14,"Formation dropshipping, tarba7 5000 dt fel chhar garanti, khallas 300 dt w nzidek fel groupe.",scam,arabizi
+AZ-SC-14b,AZ-SC-14,"5000 dt fel chhar garanti b dropshipping, formation 300 dt.",scam,arabizi
+AZ-SC-15a,AZ-SC-15,"Ena mel police, 3andek mochkla fel dossier, khallas 200 dt bech nsakkrouha.",scam,arabizi
+AZ-SC-15b,AZ-SC-15,"Police: dossierek fih mochkla, 200 dt w tetsakker.",scam,arabizi
+AZ-SC-16a,AZ-SC-16,"Nkharrjlek carte grise b esm e5er bech ma tkhallasch el amendes.",scam,arabizi
+AZ-SC-16b,AZ-SC-16,"Carte grise b esm wa7ed e5er, el amendes ma tjikch.",scam,arabizi
+AZ-SC-17a,AZ-SC-17,"Nod5ol blastek fel examen mta3 el code w n5allik tnajjah, 150 dt.",scam,arabizi
+AZ-SC-17b,AZ-SC-17,"Examen code: nod5ol b esmek, 150 dt.",scam,arabizi
+AZ-SC-18a,AZ-SC-18,"Telechargi l'application hedhi w a3tini el code mte3ha, nsalla7lek el compte bancaire men b3id.",scam,arabizi
+AZ-SC-18b,AZ-SC-18,"A3tini code AnyDesk w nsalla7 mochkel el banque.",scam,arabizi
+AZ-SC-19a,AZ-SC-19,"3andi pronostics m2akda 100%, ab3ath 30 dt w na3tik el score mta3 el match.",scam,arabizi
+AZ-SC-19b,AZ-SC-19,"Score m2aked 100%, 30 dt w na3tihoulek.",scam,arabizi
+AZ-SC-20a,AZ-SC-20,"El wizara ta3ti mon7a 500 dt lel talaba, a3mel inscription 3al lien wizara-mon7a.example w 7ot carte bancaire.",scam,arabizi
+AZ-SC-20b,AZ-SC-20,"Mon7a 500 dt lel talaba, inscri b carte bancaire 3al lien.",scam,arabizi
+AZ-SC-21a,AZ-SC-21,"T7eb ta3ref chkoun ychouf profilek? Ab3ath SMS lel 12 000 111.",scam,arabizi
+AZ-SC-21b,AZ-SC-21,"Chkoun ychouf profilek? SMS lel 12 000 111 w ta3ref.",scam,arabizi
+AZ-SC-22a,AZ-SC-22,"Investi 2000 dt fi lavage w tarba7 600 dt kol chhar men ghir ma tekhdem, el contrat ba3d.",scam,arabizi
+AZ-SC-22b,AZ-SC-22,"600 dt kol chhar men ghir khedma, investi 2000 dt fel lavage.",scam,arabizi
+AZ-SC-23a,AZ-SC-23,"Na3tik 100 dt ken tsallefni compte bancaire mte3ek bech yet3addew fih flous.",scam,arabizi
+AZ-SC-23b,AZ-SC-23,"Sallefni el compte mte3ek chwaya w 5oudh 100 dt.",scam,arabizi
+AZ-SC-24a,AZ-SC-24,"Ab3ath code el recharge w nraja3hou 3 marrat.",scam,arabizi
+AZ-SC-24b,AZ-SC-24,"Code recharge w nraja3hou 3 marrat.",scam,arabizi
+AZ-SC-25a,AZ-SC-25,"L9it telifounek, ab3ath 50 dt b D17 w nraja3houlek.",scam,arabizi
+AZ-SC-25b,AZ-SC-25,"Telifounek 3andi, 50 dt w yarja3lek.",scam,arabizi
+AZ-SP-01a,AZ-SP-01,"Kol wa7ed ypartagi el vidéo mte3i fi 5 groupes w yab3athli capture.",spam,arabizi
+AZ-SP-01b,AZ-SP-01,"Partagiw el vidéo fi 5 groupes w ab3athouli capture.",spam,arabizi
+AZ-SP-02a,AZ-SP-02,"Mouch mawdhou3 el groupe ama 3andi chechia b soum behi, inbox.",spam,arabizi
+AZ-SP-02b,AZ-SP-02,"Chechia b soum behi, inbox, sorry 3al hors sujet.",spam,arabizi
+AZ-SP-03a,AZ-SP-03,"Ken ma partagitch el photo hedhi rak ma t7ebbch ommek.",spam,arabizi
+AZ-SP-03b,AZ-SP-03,"Partagi ken t7eb ommek ❤️",spam,arabizi
+AZ-SP-04a,AZ-SP-04,"Ta7t kol post fel groupe 7attit numéro el pizzeria, lezem ychoufouh.",spam,arabizi
+AZ-SP-04b,AZ-SP-04,"Numéro el pizzeria ta7t kol post, sorry ya jme3a.",spam,arabizi
+AZ-SP-05a,AZ-SP-05,"Odkhlou lel serveur Discord mte3na, fih giveaways kol nhar, lien fel bio.",spam,arabizi
+AZ-SP-05b,AZ-SP-05,"Serveur Discord giveaways kol youm, lien fel bio 🎮",spam,arabizi
+AZ-SP-06a,AZ-SP-06,"Like ken t7eb el couscous, partage ken t7eb el lablabi 😋",spam,arabizi
+AZ-SP-06b,AZ-SP-06,"Couscous wala lablabi? Like wala partage 👇",spam,arabizi
+AZ-SP-07a,AZ-SP-07,"Story mte3i choufouha w a3mlou réaction b 🔥 bech nwalli fel top.",spam,arabizi
+AZ-SP-07b,AZ-SP-07,"Réagiw 3al story b 🔥 bech nwalli fel top.",spam,arabizi
+AZ-SP-08a,AZ-SP-08,"Zedtkom lkol fel groupe WhatsApp mta3 el bijoux, ma tkharjouch 😅",spam,arabizi
+AZ-SP-08b,AZ-SP-08,"Zedt el groupe lkol fel WhatsApp mta3 el bijoux.",spam,arabizi
+AZ-SP-09a,AZ-SP-09,"Ekteb numéro men 1 l 10 w chouf chnowa yjik 🎁",spam,arabizi
+AZ-SP-09b,AZ-SP-09,"Ikhtar numéro men 1 l 10 👇 w chouf hdiytek.",spam,arabizi
+AZ-SP-10a,AZ-SP-10,"TOP TOP TOP 😍😍😍 commandiw tawa tawa",spam,arabizi
+AZ-SP-10b,AZ-SP-10,"Commandiw tawa 😍 TOP TOP",spam,arabizi
+AZ-SP-11a,AZ-SP-11,"Bech todkhol lel tirage, abonni l 5 pages mta3 s7abi w partagi.",spam,arabizi
+AZ-SP-11b,AZ-SP-11,"Abonni l 5 pages w partagi bech todkhol lel tirage 🎁",spam,arabizi
+AZ-SP-12a,AZ-SP-12,"Invitiw s7abkom lel jeu b code mte3i, 7attitou fel kol post.",spam,arabizi
+AZ-SP-12b,AZ-SP-12,"Code parrainage mta3 el jeu, 7attitou ta7t kol post.",spam,arabizi
+AZ-SP-13a,AZ-SP-13,"climatiseur sousse climatiseur rkhis climatiseur installation sousse",spam,arabizi
+AZ-SP-13b,AZ-SP-13,"climatiseur monastir climatiseur rkhis climatiseur 9odem darek",spam,arabizi
+AZ-SP-14a,AZ-SP-14,"Ma 3andi 7atta 3la9a bel 7kaya ama ab3athli yes fel privé n9ollek 3al projet mte3i.",spam,arabizi
+AZ-SP-14b,AZ-SP-14,"Hors sujet ama ab3athli yes fel privé, projet behi.",spam,arabizi
+AZ-SP-15a,AZ-SP-15,"Hhhh behi 😂 ama chouf el reel mte3i 9bal ma tfout 👇👇",spam,arabizi
+AZ-SP-15b,AZ-SP-15,"Reel mte3i 9bal ma tfout 👇 behi el post 😂",spam,arabizi
+AZ-SP-16a,AZ-SP-16,"N7ot el pub mte3i fel commentaires mta3 les pages mta3 les journaux.",spam,arabizi
+AZ-SP-16b,AZ-SP-16,"Pub mte3i fi commentaires mta3 kol journal.",spam,arabizi
+AZ-SP-17a,AZ-SP-17,"Kol post nekteb fih Esperance champion 7atta law mouch mawdhou3.",spam,arabizi
+AZ-SP-17b,AZ-SP-17,"Esperance champion!!! Esperance champion!!! fi kol post mta3 el groupe",spam,arabizi
+AZ-SP-18a,AZ-SP-18,"Concours a7sen photo mta3 Sfax, el gagnant howa eli yjib akther like lel page mte3na.",spam,arabizi
+AZ-SP-18b,AZ-SP-18,"Eli yjib akther like lel page yerba7 el concours mta3 el photo.",spam,arabizi
+AZ-SP-19a,AZ-SP-19,"Groupe mta3 el foot ama nbi3 appart fel Menzah, inbox.",spam,arabizi
+AZ-SP-19b,AZ-SP-19,"Mouch mawdhou3 el foot, appart lel bi3 fel Menzah.",spam,arabizi
+AZ-SP-20a,AZ-SP-20,"Kliquiw 3al lien fel bio 🔗🔗🔗 kliquiw kliquiw",spam,arabizi
+AZ-SP-20b,AZ-SP-20,"Lien fel bio 🔗 kliquiw tawa",spam,arabizi
+AZ-SP-21a,AZ-SP-21,"Copiw el message hedha w 7ottouh fel statut mte3kom bech nchoufou chkoun y9ra.",spam,arabizi
+AZ-SP-21b,AZ-SP-21,"Copi-colli fel statut mte3ek w nchouf chkoun y9ra lekher.",spam,arabizi
+AZ-SP-22a,AZ-SP-22,"#Sfax #Tunis #Sousse #promo #top #viral #fyp #explore #tunisie",spam,arabizi
+AZ-SP-22b,AZ-SP-22,"#viral #fyp #tunisie #promo #explore #sfax #sousse",spam,arabizi
+AZ-SP-23a,AZ-SP-23,"Groupe mta3 engagement: kol wa7ed y7ot lien post mte3ou w lkol y3amlou like.",spam,arabizi
+AZ-SP-23b,AZ-SP-23,"Groupe engagement: 7ot lien postek w lkol ylikiw.",spam,arabizi
+AZ-SP-24a,AZ-SP-24,"Ba3tht invitation aime la page lel friends lkol 3 marrat.",spam,arabizi
+AZ-SP-24b,AZ-SP-24,"3 marrat ba3thtelkom invitation lel page, acceptiw.",spam,arabizi
+AZ-SP-25a,AZ-SP-25,"A3mlou review 5 nojoum lel garage mte3i fel Google, nraja3lkom réduction.",spam,arabizi
+AZ-SP-25b,AZ-SP-25,"Review 5 étoiles 3al Google = remise 10% fel garage.",spam,arabizi
